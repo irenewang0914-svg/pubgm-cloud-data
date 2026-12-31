@@ -1,0 +1,10255 @@
+{
+ "generated_from": "单机版.html window.__PEL__ (playerDetail + players season lists)",
+ "note": "选手名 -> player_uid 身份表，仅用于把主库选手名对应到个人快照 player_uid；同一名字可能对应多个 uid（不同赛季选手），匹配时以 uid + season_id 双键为准。",
+ "count": 1708,
+ "players": [
+  {
+   "uid": "60010033",
+   "name": "焕仔",
+   "season_id": "2021PEL_S1",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2021PEL_S1",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2021PEL_S2",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2021PEL_S3",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2021PEL_S4",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2022PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2022PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2023PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2023PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2024PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010046",
+   "name": "沫竹",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60010046",
+   "name": "KSG・沫竹",
+   "season_id": "career_history",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2021PEL_S1",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2021PEL_S2",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2021PEL_S3",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2021PEL_S4",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2023PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2023PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2024PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2024PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2025PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2025PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2026PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010048",
+   "name": "龙崽",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010048",
+   "name": "JDG・龙崽_",
+   "season_id": "career_history",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010049",
+   "name": "漫涵",
+   "season_id": "2021PEL_S1",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010049",
+   "name": "漫涵",
+   "season_id": "2021PEL_S2",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010049",
+   "name": "漫涵",
+   "season_id": "2021PEL_S4",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010049",
+   "name": "漫涵",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010054",
+   "name": "君墨",
+   "season_id": "2021PEL_S3",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010054",
+   "name": "君墨",
+   "season_id": "2021PEL_S4",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010054",
+   "name": "君墨",
+   "season_id": "2022PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010054",
+   "name": "君墨",
+   "season_id": "2022PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010054",
+   "name": "君墨",
+   "season_id": "2023PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010054",
+   "name": "君墨",
+   "season_id": "2023PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010054",
+   "name": "君墨",
+   "season_id": "2024PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010058",
+   "name": "晓楠",
+   "season_id": "2021PEL_S1",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2021PEL_S2",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2021PEL_S3",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2022PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2024PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京DRG"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2026PEL_S1",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010058",
+   "name": "神森森",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010058",
+   "name": "4AM・神森森_",
+   "season_id": "career_history",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2021PEL_S1",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2021PEL_S2",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2021PEL_S3",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2023PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2024PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东DRG"
+  },
+  {
+   "uid": "60010067",
+   "name": "Z9",
+   "season_id": "2025PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010068",
+   "name": "柠乐",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010078",
+   "name": "Free",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010078",
+   "name": "Free",
+   "season_id": "2023PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010080",
+   "name": "101",
+   "season_id": "2021PEL_S3",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010086",
+   "name": "属羊",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏RNG"
+  },
+  {
+   "uid": "60010086",
+   "name": "属羊",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010086",
+   "name": "属羊",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010097",
+   "name": "初大糖",
+   "season_id": "2021PEL_S1",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010097",
+   "name": "初大糖",
+   "season_id": "2021PEL_S2",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010110",
+   "name": "花格",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010110",
+   "name": "花格",
+   "season_id": "2021PEL_S3",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2021PEL_S3",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2023PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2024PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2024PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2025PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2025PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010122",
+   "name": "qc",
+   "season_id": "2026PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010122",
+   "name": "TEC・qc",
+   "season_id": "career_history",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010130",
+   "name": "苏禹路",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010130",
+   "name": "苏禹路",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏RNG"
+  },
+  {
+   "uid": "60010130",
+   "name": "苏禹路",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010130",
+   "name": "苏禹路",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010130",
+   "name": "苏禹路",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010130",
+   "name": "苏禹路",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2021PEL_S1",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2021PEL_S3",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2021PEL_S4",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2022PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2022PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010131",
+   "name": "与扬",
+   "season_id": "2026PEL_S2",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60010131",
+   "name": "ETK・与扬",
+   "season_id": "career_history",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2021PEL_S1",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2021PEL_S2",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2021PEL_S4",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010134",
+   "name": "挚爱",
+   "season_id": "2025PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2021PEL_S1",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2021PEL_S2",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2021PEL_S4",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2023PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2023PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2024PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2024PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2025PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2025PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "闪电",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010137",
+   "name": "RSG・闪电",
+   "season_id": "career_history",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010138",
+   "name": "浅唱",
+   "season_id": "2023PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60010138",
+   "name": "浅唱",
+   "season_id": "2023PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60010138",
+   "name": "浅唱",
+   "season_id": "2024PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010138",
+   "name": "浅唱",
+   "season_id": "2024PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010138",
+   "name": "浅唱",
+   "season_id": "2025PEL_S1",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60010138",
+   "name": "浅唱",
+   "season_id": "2025PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010138",
+   "name": "浅唱",
+   "season_id": "2026PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010138",
+   "name": "Tianba・浅唱",
+   "season_id": "career_history",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010139",
+   "name": "知沐",
+   "season_id": "2021PEL_S1",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010139",
+   "name": "知沐",
+   "season_id": "2021PEL_S2",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010150",
+   "name": "朔1812",
+   "season_id": "2021PEL_S2",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010150",
+   "name": "朔1812",
+   "season_id": "2021PEL_S3",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010150",
+   "name": "朔1812",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010150",
+   "name": "朔1812",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010150",
+   "name": "朔1812",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010157",
+   "name": "姑苏",
+   "season_id": "2021PEL_S3",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2021PEL_S1",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2021PEL_S2",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2021PEL_S3",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2021PEL_S4",
+   "team_name": "河南Q9"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2022PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2022PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2023PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2023PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2024PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2024PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2025PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010184",
+   "name": "RGG",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2021PEL_S1",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2021PEL_S2",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2021PEL_S3",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2022PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2023PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2023PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2024PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2025PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2026PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "OnlyS",
+   "season_id": "2026PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010185",
+   "name": "TJB・OnlyS",
+   "season_id": "career_history",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2021PEL_S1",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2021PEL_S2",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2021PEL_S3",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2021PEL_S4",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2022PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2022PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2023PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2023PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2024PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2024PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2025PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2025PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2026PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "猫猫",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010188",
+   "name": "LGD・猫猫",
+   "season_id": "career_history",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2021PEL_S2",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2021PEL_S3",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2024PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010189",
+   "name": "Alan",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010189",
+   "name": "TC・Alan_",
+   "season_id": "career_history",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2021PEL_S1",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2021PEL_S2",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2021PEL_S4",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2022PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2023PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2024PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010190",
+   "name": "YZZ",
+   "season_id": "2025PEL_S2",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60010193",
+   "name": "叮铛",
+   "season_id": "2021PEL_S1",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010193",
+   "name": "叮铛",
+   "season_id": "2021PEL_S3",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010193",
+   "name": "叮铛",
+   "season_id": "2022PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60010193",
+   "name": "叮铛",
+   "season_id": "2022PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60010193",
+   "name": "叮铛",
+   "season_id": "2023PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60010193",
+   "name": "叮铛",
+   "season_id": "2023PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60010194",
+   "name": "狗子",
+   "season_id": "2021PEL_S1",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010194",
+   "name": "狗子",
+   "season_id": "2021PEL_S2",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010195",
+   "name": "原心",
+   "season_id": "2021PEL_S1",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010195",
+   "name": "原心",
+   "season_id": "2021PEL_S2",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010195",
+   "name": "原心",
+   "season_id": "2021PEL_S3",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010196",
+   "name": "xxku",
+   "season_id": "2021PEL_S1",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010196",
+   "name": "xxku",
+   "season_id": "2021PEL_S2",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010196",
+   "name": "xxku",
+   "season_id": "2021PEL_S3",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010196",
+   "name": "xxku",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010196",
+   "name": "xxku",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010196",
+   "name": "xxku",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2021PEL_S1",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2021PEL_S2",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2021PEL_S3",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "阿杰",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010212",
+   "name": "TT・阿杰",
+   "season_id": "career_history",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010213",
+   "name": "爱笑",
+   "season_id": "2021PEL_S1",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010213",
+   "name": "爱笑",
+   "season_id": "2021PEL_S2",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010213",
+   "name": "爱笑",
+   "season_id": "2021PEL_S3",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010213",
+   "name": "爱笑",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010213",
+   "name": "爱笑",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010213",
+   "name": "爱笑",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2021PEL_S1",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2021PEL_S2",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2021PEL_S3",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2026PEL_S1",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010214",
+   "name": "磊仔",
+   "season_id": "2026PEL_S2",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010214",
+   "name": "LTG・磊仔",
+   "season_id": "career_history",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010224",
+   "name": "厨神逍遥",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010224",
+   "name": "厨神逍遥",
+   "season_id": "2021PEL_S2",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010224",
+   "name": "厨神逍遥",
+   "season_id": "2021PEL_S3",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010224",
+   "name": "厨神逍遥",
+   "season_id": "2021PEL_S4",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010224",
+   "name": "厨神逍遥",
+   "season_id": "2022PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010224",
+   "name": "厨神逍遥",
+   "season_id": "2023PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010232",
+   "name": "波波",
+   "season_id": "2021PEL_S4",
+   "team_name": "西安DKG"
+  },
+  {
+   "uid": "60010232",
+   "name": "波波",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010232",
+   "name": "波波",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010250",
+   "name": "Lolita",
+   "season_id": "2021PEL_S1",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010250",
+   "name": "Lolita",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010250",
+   "name": "Lolita",
+   "season_id": "2021PEL_S3",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010250",
+   "name": "Lolita",
+   "season_id": "2021PEL_S4",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010250",
+   "name": "Lolita",
+   "season_id": "2022PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010250",
+   "name": "Lolita",
+   "season_id": "2022PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010250",
+   "name": "Lolita",
+   "season_id": "2023PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2021PEL_S1",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2021PEL_S2",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2021PEL_S3",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2021PEL_S4",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2022PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2022PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2023PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2023PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都PAI"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010251",
+   "name": "微笑",
+   "season_id": "2026PEL_S2",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010251",
+   "name": "HHG・微笑",
+   "season_id": "career_history",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010261",
+   "name": "762",
+   "season_id": "2021PEL_S1",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010264",
+   "name": "2DO",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010264",
+   "name": "2DO",
+   "season_id": "2021PEL_S4",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010264",
+   "name": "2DO",
+   "season_id": "2022PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010264",
+   "name": "2DO",
+   "season_id": "2022PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2021PEL_S1",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2021PEL_S2",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2021PEL_S3",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2021PEL_S4",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2022PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2022PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2023PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2023PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都PAI"
+  },
+  {
+   "uid": "60010296",
+   "name": "锁骨",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2021PEL_S1",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2022PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2022PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2023PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2023PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2024PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2024PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2025PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2025PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2026PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010300",
+   "name": "Ydd",
+   "season_id": "2026PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010300",
+   "name": "NV・Ydd",
+   "season_id": "career_history",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010308",
+   "name": "Xbei",
+   "season_id": "2021PEL_S4",
+   "team_name": "西安DKG"
+  },
+  {
+   "uid": "60010309",
+   "name": "929",
+   "season_id": "2021PEL_S4",
+   "team_name": "河南Q9"
+  },
+  {
+   "uid": "60010309",
+   "name": "929",
+   "season_id": "2022PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010309",
+   "name": "929",
+   "season_id": "2022PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010327",
+   "name": "慕七",
+   "season_id": "2021PEL_S1",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010327",
+   "name": "慕七",
+   "season_id": "2021PEL_S3",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010327",
+   "name": "慕七",
+   "season_id": "2021PEL_S4",
+   "team_name": "河南Q9"
+  },
+  {
+   "uid": "60010343",
+   "name": "XBaiC",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2021PEL_S1",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2021PEL_S3",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2021PEL_S4",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2022PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2022PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2023PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010361",
+   "name": "黄sir",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2021PEL_S1",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2021PEL_S3",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2021PEL_S4",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2022PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2022PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2024PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010363",
+   "name": "苏楠",
+   "season_id": "2026PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010363",
+   "name": "KONE・苏楠",
+   "season_id": "career_history",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010371",
+   "name": "海",
+   "season_id": "2023PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010371",
+   "name": "海",
+   "season_id": "2023PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010374",
+   "name": "778",
+   "season_id": "2021PEL_S1",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2021PEL_S1",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2021PEL_S2",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2021PEL_S3",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2021PEL_S4",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2022PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2022PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2023PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2023PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2024PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2024PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2025PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2025PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2026PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010375",
+   "name": "SuKi",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010375",
+   "name": "WBG・SuKi",
+   "season_id": "career_history",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010376",
+   "name": "九九",
+   "season_id": "2021PEL_S1",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010376",
+   "name": "九九",
+   "season_id": "2021PEL_S2",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010376",
+   "name": "九九",
+   "season_id": "2021PEL_S3",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010376",
+   "name": "九九",
+   "season_id": "2021PEL_S4",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010376",
+   "name": "九九",
+   "season_id": "2022PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010376",
+   "name": "九九",
+   "season_id": "2022PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010376",
+   "name": "九九",
+   "season_id": "2023PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010384",
+   "name": "六酱",
+   "season_id": "2021PEL_S1",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010384",
+   "name": "Mix6GG",
+   "season_id": "2021PEL_S3",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010384",
+   "name": "Mix6GG",
+   "season_id": "2022PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010384",
+   "name": "Mix6GG",
+   "season_id": "2023PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010384",
+   "name": "Mix6GG",
+   "season_id": "2024PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010389",
+   "name": "西木",
+   "season_id": "2021PEL_S1",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010391",
+   "name": "柒泽",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑l",
+   "season_id": "2021PEL_S1",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑",
+   "season_id": "2021PEL_S2",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑",
+   "season_id": "2021PEL_S3",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010396",
+   "name": "晓小剑",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010397",
+   "name": "新赫l",
+   "season_id": "2021PEL_S1",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010397",
+   "name": "新赫",
+   "season_id": "2021PEL_S2",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010397",
+   "name": "新赫",
+   "season_id": "2021PEL_S3",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010397",
+   "name": "新赫",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010397",
+   "name": "新赫",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010397",
+   "name": "新赫",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svanxx",
+   "season_id": "2021PEL_S1",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2021PEL_S2",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2021PEL_S3",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2024PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2025PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2025PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2026PEL_S1",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010398",
+   "name": "33Svan",
+   "season_id": "2026PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010398",
+   "name": "TEC・33Svanx",
+   "season_id": "career_history",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2021PEL_S1",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2021PEL_S2",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2021PEL_S3",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2022PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "Suk",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010399",
+   "name": "WBG・Suk_",
+   "season_id": "career_history",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2021PEL_S1",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2021PEL_S2",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2021PEL_S3",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2021PEL_S4",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2023PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2023PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2024PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2024PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2025PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010402",
+   "name": "Dd",
+   "season_id": "2025PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010403",
+   "name": "Quan",
+   "season_id": "2021PEL_S1",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010403",
+   "name": "Quan",
+   "season_id": "2021PEL_S2",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010403",
+   "name": "Quan",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010403",
+   "name": "Quan",
+   "season_id": "2021PEL_S4",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010422",
+   "name": "忆旭",
+   "season_id": "2021PEL_S1",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010422",
+   "name": "忆旭",
+   "season_id": "2021PEL_S2",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010422",
+   "name": "忆旭",
+   "season_id": "2021PEL_S3",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010422",
+   "name": "忆旭",
+   "season_id": "2021PEL_S4",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010424",
+   "name": "Xiyan",
+   "season_id": "2021PEL_S3",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010424",
+   "name": "XiYan",
+   "season_id": "2021PEL_S4",
+   "team_name": "河南Q9"
+  },
+  {
+   "uid": "60010424",
+   "name": "XiYan",
+   "season_id": "2022PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010424",
+   "name": "XiYan",
+   "season_id": "2022PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010429",
+   "name": "iLaugh",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010431",
+   "name": "岁月",
+   "season_id": "2021PEL_S3",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010432",
+   "name": "火火",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010438",
+   "name": "梨衣",
+   "season_id": "2021PEL_S1",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010438",
+   "name": "梨衣",
+   "season_id": "2021PEL_S2",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010438",
+   "name": "梨衣",
+   "season_id": "2021PEL_S3",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010438",
+   "name": "梨衣",
+   "season_id": "2021PEL_S4",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010438",
+   "name": "梨衣",
+   "season_id": "2022PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010446",
+   "name": "XueYu",
+   "season_id": "2021PEL_S3",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010446",
+   "name": "XueYu",
+   "season_id": "2021PEL_S4",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010450",
+   "name": "SunFloweru",
+   "season_id": "2021PEL_S1",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010450",
+   "name": "SunFloweru",
+   "season_id": "2021PEL_S2",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010450",
+   "name": "SunFloweru",
+   "season_id": "2021PEL_S3",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010450",
+   "name": "SunFloweru",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010450",
+   "name": "SunFloweru",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010450",
+   "name": "SunFloweru",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010451",
+   "name": "枫",
+   "season_id": "2021PEL_S1",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010451",
+   "name": "枫",
+   "season_id": "2021PEL_S2",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010451",
+   "name": "枫",
+   "season_id": "2021PEL_S3",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2021PEL_S1",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2021PEL_S2",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2021PEL_S4",
+   "team_name": "河南Q9"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2022PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2023PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010455",
+   "name": "舒展Sz",
+   "season_id": "2023PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2021PEL_S1",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2021PEL_S2",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏RNG"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2024PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2025PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2026PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010457",
+   "name": "星尘",
+   "season_id": "2026PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010457",
+   "name": "ACT・星尘",
+   "season_id": "career_history",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2021PEL_S1",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2021PEL_S2",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏RNG"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2026PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010458",
+   "name": "小志Xz1",
+   "season_id": "2026PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010458",
+   "name": "KONE・小志Xz",
+   "season_id": "career_history",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2021PEL_S2",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2021PEL_S4",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2022PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2022PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2023PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2024PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2025PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2026PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010459",
+   "name": "自然灿",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010459",
+   "name": "STE・自然灿",
+   "season_id": "career_history",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2021PEL_S1",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2022PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2022PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2023PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2024PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2025PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2025PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2026PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "司马光",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010463",
+   "name": "AG・司马光",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c1",
+   "season_id": "2021PEL_S1",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2021PEL_S2",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2021PEL_S3",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2021PEL_S4",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2022PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2022PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2023PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2023PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2024PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2025PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2025PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2026PEL_S1",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010468",
+   "name": "诚c",
+   "season_id": "2026PEL_S2",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010468",
+   "name": "HHG・诚c_",
+   "season_id": "career_history",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010469",
+   "name": "A6",
+   "season_id": "2021PEL_S1",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010469",
+   "name": "A6",
+   "season_id": "2021PEL_S2",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010469",
+   "name": "A6",
+   "season_id": "2021PEL_S3",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010469",
+   "name": "A6",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010469",
+   "name": "A6",
+   "season_id": "2022PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010470",
+   "name": "光",
+   "season_id": "2021PEL_S1",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010470",
+   "name": "光",
+   "season_id": "2021PEL_S2",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010470",
+   "name": "光",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010470",
+   "name": "光",
+   "season_id": "2021PEL_S4",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2021PEL_S1",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2021PEL_S2",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2021PEL_S4",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2023PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2024PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2024PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2025PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2025PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010471",
+   "name": "格子",
+   "season_id": "2026PEL_S2",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010471",
+   "name": "HHG・格子",
+   "season_id": "career_history",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010474",
+   "name": "Cat",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010475",
+   "name": "竞争",
+   "season_id": "2021PEL_S1",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010475",
+   "name": "竞争",
+   "season_id": "2021PEL_S2",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010475",
+   "name": "竞争",
+   "season_id": "2021PEL_S3",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010475",
+   "name": "竞争",
+   "season_id": "2021PEL_S4",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010475",
+   "name": "竞争",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010475",
+   "name": "竞争",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010476",
+   "name": "WaxGourd",
+   "season_id": "2021PEL_S1",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010477",
+   "name": "青尢",
+   "season_id": "2021PEL_S1",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010477",
+   "name": "青尢",
+   "season_id": "2021PEL_S2",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010477",
+   "name": "青尢",
+   "season_id": "2021PEL_S3",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010477",
+   "name": "青尢",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010477",
+   "name": "青尢",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010477",
+   "name": "青尢",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010481",
+   "name": "毛毛",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2021PEL_S1",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2021PEL_S4",
+   "team_name": "河南Q9"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2022PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2023PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2024PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010482",
+   "name": "舒寒",
+   "season_id": "2025PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010484",
+   "name": "久我",
+   "season_id": "2021PEL_S1",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010484",
+   "name": "久我",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010487",
+   "name": "Coolboy",
+   "season_id": "2021PEL_S1",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010487",
+   "name": "Coolboy",
+   "season_id": "2021PEL_S2",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "paraboy",
+   "season_id": "2021PEL_S1",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2021PEL_S2",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2021PEL_S3",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2024PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2024PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010488",
+   "name": "Paraboy",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010488",
+   "name": "JDG・Paraboy_",
+   "season_id": "career_history",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2021PEL_S1",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2021PEL_S2",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2021PEL_S3",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2023PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2024PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2025PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2025PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60010489",
+   "name": "Jimmy",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010489",
+   "name": "TT・居米",
+   "season_id": "career_history",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2021PEL_S1",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2021PEL_S2",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2021PEL_S3",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2023PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2024PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2024PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2025PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010490",
+   "name": "Order",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010490",
+   "name": "RSG・Order",
+   "season_id": "career_history",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010496",
+   "name": "雨季",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010499",
+   "name": "Memory",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010499",
+   "name": "Memory",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010499",
+   "name": "Memory",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010502",
+   "name": "打手",
+   "season_id": "2021PEL_S1",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010502",
+   "name": "打手",
+   "season_id": "2021PEL_S2",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010502",
+   "name": "打手",
+   "season_id": "2021PEL_S3",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60010502",
+   "name": "打手",
+   "season_id": "2021PEL_S4",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010502",
+   "name": "打手",
+   "season_id": "2022PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyyl",
+   "season_id": "2021PEL_S1",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2021PEL_S3",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "wyy",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010506",
+   "name": "TC・wyy_",
+   "season_id": "career_history",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2021PEL_S1",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2021PEL_S3",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2021PEL_S4",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010507",
+   "name": "释怀",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志l",
+   "season_id": "2021PEL_S1",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2021PEL_S3",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2021PEL_S4",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2022PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2022PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2024PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2025PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010508",
+   "name": "珊志",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010508",
+   "name": "WBG・珊志",
+   "season_id": "career_history",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010509",
+   "name": "大将军",
+   "season_id": "2021PEL_S1",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010509",
+   "name": "大将军",
+   "season_id": "2021PEL_S2",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010509",
+   "name": "大将军",
+   "season_id": "2022PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2021PEL_S1",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2021PEL_S2",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2021PEL_S3",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60010510",
+   "name": "北斋",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60010510",
+   "name": "Crab・北斋斋",
+   "season_id": "career_history",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60010511",
+   "name": "MingSkr",
+   "season_id": "2021PEL_S1",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2021PEL_S2",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2021PEL_S3",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "MingSkr",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2024PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010511",
+   "name": "mingskr",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010511",
+   "name": "4AM・mingskr",
+   "season_id": "career_history",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010512",
+   "name": "野马",
+   "season_id": "2021PEL_S1",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010512",
+   "name": "野马",
+   "season_id": "2021PEL_S3",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010512",
+   "name": "野马",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2021PEL_S1",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2021PEL_S2",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2021PEL_S3",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2021PEL_S4",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2022PEL_S1",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2024PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerC",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010518",
+   "name": "FlowerCl",
+   "season_id": "2025PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2021PEL_S1",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2021PEL_S2",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2021PEL_S3",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010520",
+   "name": "pickfeet",
+   "season_id": "2024PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2021PEL_S1",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2021PEL_S2",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2021PEL_S3",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2021PEL_S4",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2022PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2022PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2023PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2023PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2024PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2025PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2025PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2026PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010521",
+   "name": "雕稳健",
+   "season_id": "2026PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010521",
+   "name": "Tianba・Eagle_",
+   "season_id": "career_history",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010522",
+   "name": "狂哥哥",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60010523",
+   "name": "陌鑫",
+   "season_id": "2021PEL_S1",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2021PEL_S1",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2023PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2023PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2024PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2026PEL_S1",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010527",
+   "name": "凌儿",
+   "season_id": "2026PEL_S2",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010527",
+   "name": "LTG・凌儿",
+   "season_id": "career_history",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2021PEL_S1",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2021PEL_S2",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010528",
+   "name": "Tian",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010528",
+   "name": "TC・Tian",
+   "season_id": "career_history",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居",
+   "season_id": "2021PEL_S1",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2021PEL_S2",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2021PEL_S4",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2022PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2022PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2023PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2024PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010529",
+   "name": "顾居居",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2021PEL_S1",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2021PEL_S2",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2021PEL_S4",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2022PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2022PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2023PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2023PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2024PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2025PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2026PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010530",
+   "name": "领域",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010530",
+   "name": "AG・领域_",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010532",
+   "name": "七七",
+   "season_id": "2021PEL_S1",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010532",
+   "name": "七七",
+   "season_id": "2021PEL_S2",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60010551",
+   "name": "陈川川",
+   "season_id": "2021PEL_S1",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010551",
+   "name": "陈川川",
+   "season_id": "2021PEL_S2",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010551",
+   "name": "陈川川",
+   "season_id": "2021PEL_S3",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010551",
+   "name": "陈川川",
+   "season_id": "2022PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010551",
+   "name": "陈川川",
+   "season_id": "2022PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010552",
+   "name": "柒泽",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰l",
+   "season_id": "2021PEL_S1",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2021PEL_S2",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2021PEL_S3",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2025PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010553",
+   "name": "轻辰",
+   "season_id": "2025PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2021PEL_S1",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2021PEL_S2",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2021PEL_S3",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010555",
+   "name": "86",
+   "season_id": "2026PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010555",
+   "name": "STE・86",
+   "season_id": "career_history",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010556",
+   "name": "若败",
+   "season_id": "2021PEL_S1",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010556",
+   "name": "若败",
+   "season_id": "2021PEL_S2",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010556",
+   "name": "若败",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010556",
+   "name": "若败",
+   "season_id": "2021PEL_S4",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60010556",
+   "name": "若败",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010556",
+   "name": "若败",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2021PEL_S1",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2021PEL_S2",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2024PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2025PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2026PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60010558",
+   "name": "77H",
+   "season_id": "2026PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010558",
+   "name": "NV・77H_",
+   "season_id": "career_history",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2021PEL_S1",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2021PEL_S2",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏RNG"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2024PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2025PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2025PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2026PEL_S1",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60010559",
+   "name": "98k",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60010559",
+   "name": "Crab・98k",
+   "season_id": "career_history",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2021PEL_S1",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2021PEL_S2",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2021PEL_S3",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2021PEL_S4",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2022PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2022PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2023PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2023PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2024PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2024PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010560",
+   "name": "帅狗",
+   "season_id": "2025PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉泉",
+   "season_id": "2021PEL_S1",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2021PEL_S2",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2021PEL_S3",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2024PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2025PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010561",
+   "name": "大泉",
+   "season_id": "2025PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60010562",
+   "name": "秀儿",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60010564",
+   "name": "king",
+   "season_id": "2021PEL_S1",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2023PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010564",
+   "name": "King",
+   "season_id": "2026PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010564",
+   "name": "TEC・King_",
+   "season_id": "career_history",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010567",
+   "name": "Beautiful",
+   "season_id": "2021PEL_S1",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010567",
+   "name": "Beautiful",
+   "season_id": "2021PEL_S2",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010567",
+   "name": "Beautiful",
+   "season_id": "2021PEL_S3",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010567",
+   "name": "Beautiful",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010567",
+   "name": "Beautiful",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010567",
+   "name": "Beautiful",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010567",
+   "name": "Beautiful",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯w",
+   "season_id": "2021PEL_S1",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯旋",
+   "season_id": "2021PEL_S2",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯旋",
+   "season_id": "2021PEL_S3",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯旋",
+   "season_id": "2021PEL_S4",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯旋",
+   "season_id": "2022PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯旋",
+   "season_id": "2022PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯旋",
+   "season_id": "2023PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60010570",
+   "name": "凯旋",
+   "season_id": "2023PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2021PEL_S2",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2021PEL_S3",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2021PEL_S4",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2022PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2022PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2024PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010585",
+   "name": "导师",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010585",
+   "name": "JDG・导师",
+   "season_id": "career_history",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2021PEL_S2",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2021PEL_S3",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2022PEL_S1",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2022PEL_S2",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2024PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60010586",
+   "name": "魏无羡",
+   "season_id": "2026PEL_S1",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60010587",
+   "name": "QingBaoB",
+   "season_id": "2021PEL_S1",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010587",
+   "name": "QingBaoB",
+   "season_id": "2021PEL_S2",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60010587",
+   "name": "QingBaoB",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60010587",
+   "name": "QingBaoB",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010587",
+   "name": "QingBaoB",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2021PEL_S2",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2021PEL_S3",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60010588",
+   "name": "记得",
+   "season_id": "2024PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010588",
+   "name": "记得",
+   "season_id": "2024PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2025PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2026PEL_S1",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010588",
+   "name": "Remember",
+   "season_id": "2026PEL_S2",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010588",
+   "name": "LTG・Remember",
+   "season_id": "career_history",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60010589",
+   "name": "Burn",
+   "season_id": "2023PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010589",
+   "name": "Burn",
+   "season_id": "2024PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010589",
+   "name": "Burn",
+   "season_id": "2024PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60010589",
+   "name": "Burn",
+   "season_id": "2025PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010589",
+   "name": "Burn",
+   "season_id": "2025PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2021PEL_S3",
+   "team_name": "STE"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010591",
+   "name": "派大兴",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010591",
+   "name": "TT・派大兴",
+   "season_id": "career_history",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60010592",
+   "name": "小羽",
+   "season_id": "2021PEL_S2",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010592",
+   "name": "小羽",
+   "season_id": "2021PEL_S3",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60010592",
+   "name": "小羽",
+   "season_id": "2022PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60010592",
+   "name": "小羽",
+   "season_id": "2022PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60014601",
+   "name": "三七",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60014601",
+   "name": "AG・三七",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60016602",
+   "name": "俗7",
+   "season_id": "2021PEL_S2",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60016602",
+   "name": "succ",
+   "season_id": "2021PEL_S3",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60016602",
+   "name": "succ",
+   "season_id": "2021PEL_S4",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60016602",
+   "name": "succ",
+   "season_id": "2022PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60016602",
+   "name": "succ",
+   "season_id": "2022PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60016602",
+   "name": "succ",
+   "season_id": "2023PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2021PEL_S4",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2022PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2022PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2023PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2023PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都PAI"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2025PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2025PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60020604",
+   "name": "枪神",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60020604",
+   "name": "KSG・枪神l",
+   "season_id": "career_history",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60054621",
+   "name": "于我",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60070629",
+   "name": "小明",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60070629",
+   "name": "小明",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60070629",
+   "name": "小明",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东DRG"
+  },
+  {
+   "uid": "60070629",
+   "name": "小明",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60088638",
+   "name": "YuZui",
+   "season_id": "2021PEL_S3",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60088638",
+   "name": "YuZui",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60096642",
+   "name": "宝",
+   "season_id": "2021PEL_S2",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60096642",
+   "name": "宝",
+   "season_id": "2021PEL_S3",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60096642",
+   "name": "宝",
+   "season_id": "2023PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60098643",
+   "name": "小五u",
+   "season_id": "2021PEL_S2",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60102645",
+   "name": "XZ",
+   "season_id": "2021PEL_S1",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60102645",
+   "name": "XZ",
+   "season_id": "2021PEL_S2",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60102645",
+   "name": "XZ",
+   "season_id": "2021PEL_S3",
+   "team_name": "SMG"
+  },
+  {
+   "uid": "60102645",
+   "name": "XZ",
+   "season_id": "2021PEL_S4",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60102645",
+   "name": "XZ",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60106647",
+   "name": "MFan",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60106647",
+   "name": "MFan",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2021PEL_S2",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60114651",
+   "name": "吒宝",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60114651",
+   "name": "KSG・吒宝",
+   "season_id": "career_history",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60116652",
+   "name": "Max",
+   "season_id": "2021PEL_S1",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60116652",
+   "name": "Max",
+   "season_id": "2021PEL_S2",
+   "team_name": "TC"
+  },
+  {
+   "uid": "60122655",
+   "name": "澈",
+   "season_id": "2021PEL_S2",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60124656",
+   "name": "鹿c",
+   "season_id": "2021PEL_S4",
+   "team_name": "西安DKG"
+  },
+  {
+   "uid": "60124656",
+   "name": "鹿c",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2021PEL_S1",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2022PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2023PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2023PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2024PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2025PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60128658",
+   "name": "15zy",
+   "season_id": "2026PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2022PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2022PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2023PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2023PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2024PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2024PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2025PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2025PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2026PEL_S1",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60130659",
+   "name": "狼影",
+   "season_id": "2026PEL_S2",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60130659",
+   "name": "HHG・狼影",
+   "season_id": "career_history",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60132660",
+   "name": "飞酱",
+   "season_id": "2021PEL_S3",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60132660",
+   "name": "飞酱",
+   "season_id": "2022PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60132660",
+   "name": "飞酱",
+   "season_id": "2022PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60132660",
+   "name": "飞酱",
+   "season_id": "2023PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60134661",
+   "name": "南屿",
+   "season_id": "2021PEL_S3",
+   "team_name": "ST"
+  },
+  {
+   "uid": "60134661",
+   "name": "南屿",
+   "season_id": "2023PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60136662",
+   "name": "长乐",
+   "season_id": "2022PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60136662",
+   "name": "长乐",
+   "season_id": "2023PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60138663",
+   "name": "阳",
+   "season_id": "2022PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2021PEL_S2",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2023PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2023PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2024PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2024PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2025PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2025PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2026PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60142665",
+   "name": "哲z",
+   "season_id": "2026PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60142665",
+   "name": "KONE・哲z",
+   "season_id": "career_history",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60144666",
+   "name": "心欣",
+   "season_id": "2021PEL_S2",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60144666",
+   "name": "心欣",
+   "season_id": "2021PEL_S3",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60144666",
+   "name": "心欣",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60144666",
+   "name": "心欣",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60144666",
+   "name": "心欣",
+   "season_id": "2026PEL_S1",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60144666",
+   "name": "心欣",
+   "season_id": "2026PEL_S2",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60144666",
+   "name": "ETK・心欣",
+   "season_id": "career_history",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2021PEL_S1",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2021PEL_S2",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2022PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2023PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2024PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2025PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2025PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60148668",
+   "name": "挽风",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60148668",
+   "name": "RSG・挽风_",
+   "season_id": "career_history",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60152670",
+   "name": "小北",
+   "season_id": "2021PEL_S4",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60152670",
+   "name": "小北",
+   "season_id": "2022PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60152670",
+   "name": "小北",
+   "season_id": "2022PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60156672",
+   "name": "狗井",
+   "season_id": "2021PEL_S2",
+   "team_name": "TJB"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2021PEL_S1",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2021PEL_S2",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2023PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2023PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2024PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2025PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2026PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60166677",
+   "name": "盒酱",
+   "season_id": "2026PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60166677",
+   "name": "NV・盒酱",
+   "season_id": "career_history",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2021PEL_S3",
+   "team_name": "LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2023PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2023PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2024PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2024PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2025PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2025PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2026PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "凌杀",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60178683",
+   "name": "LGD・凌杀l",
+   "season_id": "career_history",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60180684",
+   "name": "天堂",
+   "season_id": "2022PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60180684",
+   "name": "天堂",
+   "season_id": "2022PEL_S2",
+   "team_name": "武汉PeRo"
+  },
+  {
+   "uid": "60186687",
+   "name": "靓仔",
+   "season_id": "2021PEL_S2",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60186687",
+   "name": "靓仔",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60188688",
+   "name": "宝藏涛",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60188688",
+   "name": "宝藏涛",
+   "season_id": "2024PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60188688",
+   "name": "宝藏涛",
+   "season_id": "2024PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60188688",
+   "name": "宝藏涛",
+   "season_id": "2025PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60188688",
+   "name": "宝藏涛",
+   "season_id": "2025PEL_S2",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60188688",
+   "name": "宝藏涛",
+   "season_id": "2026PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60194691",
+   "name": "七杀",
+   "season_id": "2021PEL_S3",
+   "team_name": "RNG"
+  },
+  {
+   "uid": "60194691",
+   "name": "七杀",
+   "season_id": "2021PEL_S4",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60194691",
+   "name": "七杀",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60194691",
+   "name": "七杀",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60194691",
+   "name": "七杀",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2021PEL_S2",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60198693",
+   "name": "北鸢",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60198693",
+   "name": "KSG・北鸢",
+   "season_id": "career_history",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60200694",
+   "name": "Tony",
+   "season_id": "2021PEL_S3",
+   "team_name": "JDE"
+  },
+  {
+   "uid": "60200694",
+   "name": "Tony",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60200694",
+   "name": "Tony",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60200694",
+   "name": "Tony",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60200694",
+   "name": "Tony",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60200694",
+   "name": "Tony",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60200694",
+   "name": "Tony",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2021PEL_S1",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2021PEL_S2",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2021PEL_S3",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2023PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2023PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2024PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2024PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60204696",
+   "name": "小帅",
+   "season_id": "2025PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2021PEL_S2",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2021PEL_S3",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2023PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2023PEL_S2",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2024PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2025PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60206697",
+   "name": "Yi",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60216702",
+   "name": "王子",
+   "season_id": "2021PEL_S2",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60216702",
+   "name": "王子",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60216702",
+   "name": "王子",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60216702",
+   "name": "王子",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60218703",
+   "name": "试探",
+   "season_id": "2021PEL_S2",
+   "team_name": "PAI"
+  },
+  {
+   "uid": "60220704",
+   "name": "ice",
+   "season_id": "2021PEL_S3",
+   "team_name": "NV"
+  },
+  {
+   "uid": "60220704",
+   "name": "ice",
+   "season_id": "2024PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60220704",
+   "name": "ice",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60220704",
+   "name": "ice",
+   "season_id": "2025PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60224706",
+   "name": "主泄",
+   "season_id": "2021PEL_S2",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60224706",
+   "name": "主泄",
+   "season_id": "2021PEL_S3",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60224706",
+   "name": "主泄",
+   "season_id": "2021PEL_S4",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2022PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2022PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2023PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2024PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东DRG"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京DRG"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60224706",
+   "name": "ZXiaoWen",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60224706",
+   "name": "TC・ZXiaoWen",
+   "season_id": "career_history",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2021PEL_S2",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2021PEL_S3",
+   "team_name": "AG"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2021PEL_S4",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2022PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2022PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2023PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2023PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2024PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2024PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60226707",
+   "name": "天宇",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60226707",
+   "name": "KSG・天宇",
+   "season_id": "career_history",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2021PEL_S3",
+   "team_name": "TMG"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2021PEL_S4",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2022PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2022PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2023PEL_S1",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2023PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都PAI"
+  },
+  {
+   "uid": "60228708",
+   "name": "秋离",
+   "season_id": "2024PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60236712",
+   "name": "97",
+   "season_id": "2021PEL_S3",
+   "team_name": "TEC"
+  },
+  {
+   "uid": "60236712",
+   "name": "97",
+   "season_id": "2023PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60236712",
+   "name": "97",
+   "season_id": "2023PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60236712",
+   "name": "97",
+   "season_id": "2024PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60236712",
+   "name": "97",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60236712",
+   "name": "97",
+   "season_id": "2025PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60236712",
+   "name": "97",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60238713",
+   "name": "GIAO",
+   "season_id": "2021PEL_S3",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60240714",
+   "name": "洋y",
+   "season_id": "2021PEL_S2",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60240714",
+   "name": "洋y",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60240714",
+   "name": "洋y",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60240714",
+   "name": "洋y",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60260724",
+   "name": "周77",
+   "season_id": "2021PEL_S3",
+   "team_name": "4AM"
+  },
+  {
+   "uid": "60260724",
+   "name": "周77",
+   "season_id": "2021PEL_S4",
+   "team_name": "上海4AM"
+  },
+  {
+   "uid": "60266727",
+   "name": "浪渡",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60266727",
+   "name": "浪渡",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60266727",
+   "name": "浪渡",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60270729",
+   "name": "500",
+   "season_id": "2021PEL_S3",
+   "team_name": "ACT"
+  },
+  {
+   "uid": "60272730",
+   "name": "运",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2023PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2023PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2024PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2024PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2025PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2025PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2026PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "阿福",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60276732",
+   "name": "LGD・阿福l",
+   "season_id": "career_history",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60290739",
+   "name": "阿魇",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60290739",
+   "name": "阿魇",
+   "season_id": "2023PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60292740",
+   "name": "江",
+   "season_id": "2022PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60312750",
+   "name": "凉介",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2023PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2023PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60344766",
+   "name": "杰",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60354771",
+   "name": "DGZ",
+   "season_id": "2023PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60354771",
+   "name": "DGZ",
+   "season_id": "2026PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60354771",
+   "name": "ACT・dgz_",
+   "season_id": "career_history",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2021PEL_S3",
+   "team_name": "RSG"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2021PEL_S4",
+   "team_name": "武汉RSG"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2022PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2022PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2023PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2023PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2024PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2024PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2025PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2025PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60396792",
+   "name": "676",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60396792",
+   "name": "Crab・676",
+   "season_id": "career_history",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60408798",
+   "name": "夏天",
+   "season_id": "2023PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60428808",
+   "name": "Lost",
+   "season_id": "2022PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2023PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2025PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2025PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60430809",
+   "name": "任",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60430809",
+   "name": "4AM・ren",
+   "season_id": "career_history",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2021PEL_S3",
+   "team_name": "Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2023PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2024PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "青稚",
+   "season_id": "2026PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60432810",
+   "name": "Tianba・青稚z",
+   "season_id": "career_history",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60434811",
+   "name": "princess",
+   "season_id": "2021PEL_S3",
+   "team_name": "Q9"
+  },
+  {
+   "uid": "60434811",
+   "name": "princess",
+   "season_id": "2023PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60434811",
+   "name": "princess",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60434811",
+   "name": "princess",
+   "season_id": "2024PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60434811",
+   "name": "princess",
+   "season_id": "2025PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60434811",
+   "name": "princess",
+   "season_id": "2025PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60434811",
+   "name": "princess",
+   "season_id": "2026PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60436812",
+   "name": "纯杰",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60436812",
+   "name": "纯杰",
+   "season_id": "2021PEL_S4",
+   "team_name": "西安DKG"
+  },
+  {
+   "uid": "60436812",
+   "name": "纯杰",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2021PEL_S3",
+   "team_name": "WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2021PEL_S4",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2022PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2025PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60438813",
+   "name": "野猫",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60438813",
+   "name": "STE・野猫",
+   "season_id": "career_history",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60440814",
+   "name": "左手",
+   "season_id": "2021PEL_S3",
+   "team_name": "DKG"
+  },
+  {
+   "uid": "60440814",
+   "name": "左手",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60440814",
+   "name": "左手",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60444816",
+   "name": "Liang",
+   "season_id": "2022PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60444816",
+   "name": "Liang",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60448818",
+   "name": "止水",
+   "season_id": "2021PEL_S4",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60450819",
+   "name": "妍",
+   "season_id": "2021PEL_S4",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60452820",
+   "name": "惊人",
+   "season_id": "2021PEL_S4",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60452820",
+   "name": "惊人",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60454821",
+   "name": "冷墨",
+   "season_id": "2021PEL_S4",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60458823",
+   "name": "小柒",
+   "season_id": "2021PEL_S4",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60460824",
+   "name": "770",
+   "season_id": "2021PEL_S4",
+   "team_name": "西安DKG"
+  },
+  {
+   "uid": "60460824",
+   "name": "770",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60460824",
+   "name": "770",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60464826",
+   "name": "头头",
+   "season_id": "2024PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60464826",
+   "name": "头头",
+   "season_id": "2025PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60494848",
+   "name": "鱼生",
+   "season_id": "2022PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60494848",
+   "name": "鱼生",
+   "season_id": "2022PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60494849",
+   "name": "夜行",
+   "season_id": "2023PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494849",
+   "name": "夜行",
+   "season_id": "2023PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494849",
+   "name": "夜行",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60494857",
+   "name": "白鸽",
+   "season_id": "2022PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60494863",
+   "name": "秋辞",
+   "season_id": "2022PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494864",
+   "name": "悲喜",
+   "season_id": "2022PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494865",
+   "name": "星仔",
+   "season_id": "2022PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494865",
+   "name": "星仔",
+   "season_id": "2022PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2022PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2022PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2023PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2023PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2024PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2024PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60494866",
+   "name": "梦杨",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60494866",
+   "name": "JDG・梦杨_",
+   "season_id": "career_history",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60494868",
+   "name": "团团",
+   "season_id": "2023PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494868",
+   "name": "团团",
+   "season_id": "2023PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494869",
+   "name": "王小歪",
+   "season_id": "2022PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494870",
+   "name": "陌陌",
+   "season_id": "2022PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494870",
+   "name": "陌陌",
+   "season_id": "2023PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494870",
+   "name": "陌陌",
+   "season_id": "2023PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494870",
+   "name": "陌陌",
+   "season_id": "2024PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494870",
+   "name": "陌陌",
+   "season_id": "2025PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60494871",
+   "name": "载物",
+   "season_id": "2022PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2022PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2022PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2023PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2024PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2024PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2025PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2025PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2026PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60494875",
+   "name": "花花",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60494875",
+   "name": "AG・花花_",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60494902",
+   "name": "武神",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60494912",
+   "name": "369",
+   "season_id": "2024PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60494923",
+   "name": "环",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60494923",
+   "name": "环_",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60494923",
+   "name": "环",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60494927",
+   "name": "Justin",
+   "season_id": "2022PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60494927",
+   "name": "Justin",
+   "season_id": "2023PEL_S1",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60494927",
+   "name": "Justin",
+   "season_id": "2023PEL_S2",
+   "team_name": "长沙TEC"
+  },
+  {
+   "uid": "60494927",
+   "name": "Justin",
+   "season_id": "2025PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60494927",
+   "name": "Justin",
+   "season_id": "2026PEL_S2",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60494927",
+   "name": "ETK・Justin",
+   "season_id": "career_history",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60494978",
+   "name": "Kiseki",
+   "season_id": "2022PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60494982",
+   "name": "CyanDeer",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏SMG"
+  },
+  {
+   "uid": "60494989",
+   "name": "莺久",
+   "season_id": "2022PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494989",
+   "name": "莺久",
+   "season_id": "2023PEL_S1",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60494992",
+   "name": "RDd",
+   "season_id": "2022PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60495001",
+   "name": "Red",
+   "season_id": "2023PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495014",
+   "name": "长歌",
+   "season_id": "2025PEL_S1",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495019",
+   "name": "芷田",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东DRG"
+  },
+  {
+   "uid": "60495019",
+   "name": "芷田",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495019",
+   "name": "芷田",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495019",
+   "name": "芷田",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495019",
+   "name": "STE・芷田",
+   "season_id": "career_history",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495051",
+   "name": "李星云",
+   "season_id": "2026PEL_S1",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60495051",
+   "name": "李星云",
+   "season_id": "2026PEL_S2",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60495051",
+   "name": "ETK・李星云l",
+   "season_id": "career_history",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60495063",
+   "name": "潇十二",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495067",
+   "name": "超凡",
+   "season_id": "2023PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60495067",
+   "name": "超凡",
+   "season_id": "2023PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60495068",
+   "name": "蓝忘机",
+   "season_id": "2024PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495068",
+   "name": "蓝忘机",
+   "season_id": "2025PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495071",
+   "name": "天",
+   "season_id": "2023PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495071",
+   "name": "天",
+   "season_id": "2024PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495071",
+   "name": "天",
+   "season_id": "2024PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495071",
+   "name": "天",
+   "season_id": "2025PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495071",
+   "name": "天",
+   "season_id": "2025PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495071",
+   "name": "天",
+   "season_id": "2026PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495071",
+   "name": "天",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495071",
+   "name": "LGD・天l",
+   "season_id": "career_history",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495079",
+   "name": "安颜",
+   "season_id": "2023PEL_S2",
+   "team_name": "重庆PAI"
+  },
+  {
+   "uid": "60495079",
+   "name": "安颜",
+   "season_id": "2024PEL_S1",
+   "team_name": "成都PAI"
+  },
+  {
+   "uid": "60495079",
+   "name": "安颜",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60495079",
+   "name": "安颜",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60495079",
+   "name": "安颜",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60495079",
+   "name": "安颜",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60495080",
+   "name": "甜椒",
+   "season_id": "2023PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495083",
+   "name": "圣光",
+   "season_id": "2025PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495092",
+   "name": "林泽瑞",
+   "season_id": "2025PEL_S1",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495099",
+   "name": "威",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495099",
+   "name": "威",
+   "season_id": "2025PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495100",
+   "name": "QYY",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60495100",
+   "name": "QYY",
+   "season_id": "2025PEL_S2",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495134",
+   "name": "Xiao7",
+   "season_id": "2023PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495134",
+   "name": "Xiao7",
+   "season_id": "2024PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495134",
+   "name": "Xiao7",
+   "season_id": "2024PEL_S2",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60495135",
+   "name": "花傲天",
+   "season_id": "2023PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495135",
+   "name": "花傲天",
+   "season_id": "2024PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495135",
+   "name": "LGD・花傲天",
+   "season_id": "career_history",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495136",
+   "name": "桐仔",
+   "season_id": "2023PEL_S2",
+   "team_name": "东莞ACT"
+  },
+  {
+   "uid": "60495137",
+   "name": "passion",
+   "season_id": "2023PEL_S2",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60495137",
+   "name": "passion",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏KONE"
+  },
+  {
+   "uid": "60495137",
+   "name": "passion",
+   "season_id": "2024PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495137",
+   "name": "passion",
+   "season_id": "2025PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495137",
+   "name": "passion",
+   "season_id": "2025PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495137",
+   "name": "passion",
+   "season_id": "2026PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495137",
+   "name": "passion",
+   "season_id": "2026PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495137",
+   "name": "KONE・passion_",
+   "season_id": "career_history",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495138",
+   "name": "染尘",
+   "season_id": "2023PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495138",
+   "name": "染尘",
+   "season_id": "2024PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495138",
+   "name": "染尘",
+   "season_id": "2024PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495138",
+   "name": "染尘",
+   "season_id": "2025PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495138",
+   "name": "染尘",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495138",
+   "name": "RSG・染尘",
+   "season_id": "career_history",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495139",
+   "name": "TingSkr",
+   "season_id": "2023PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495139",
+   "name": "TingSkr",
+   "season_id": "2024PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495139",
+   "name": "TingSkr",
+   "season_id": "2024PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495143",
+   "name": "末世",
+   "season_id": "2024PEL_S2",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60495143",
+   "name": "末世",
+   "season_id": "2025PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60495143",
+   "name": "末世",
+   "season_id": "2025PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495152",
+   "name": "麋鹿",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495152",
+   "name": "麋鹿",
+   "season_id": "2024PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495152",
+   "name": "麋鹿",
+   "season_id": "2025PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495152",
+   "name": "麋鹿",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495152",
+   "name": "麋鹿",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495152",
+   "name": "麋鹿",
+   "season_id": "2026PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495152",
+   "name": "Tianba・麋鹿_",
+   "season_id": "career_history",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495153",
+   "name": "阿清",
+   "season_id": "2024PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495153",
+   "name": "阿清",
+   "season_id": "2024PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495153",
+   "name": "阿清",
+   "season_id": "2025PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495153",
+   "name": "阿清",
+   "season_id": "2025PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495153",
+   "name": "阿清",
+   "season_id": "2026PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495153",
+   "name": "阿清",
+   "season_id": "2026PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495153",
+   "name": "VS・阿清_",
+   "season_id": "career_history",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495154",
+   "name": "雨沫",
+   "season_id": "2024PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495155",
+   "name": "无痕",
+   "season_id": "2024PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495155",
+   "name": "无痕",
+   "season_id": "2025PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495155",
+   "name": "无痕",
+   "season_id": "2025PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495155",
+   "name": "无痕",
+   "season_id": "2026PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495155",
+   "name": "无痕",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495155",
+   "name": "RSG・无痕",
+   "season_id": "career_history",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495156",
+   "name": "野桃",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495156",
+   "name": "野桃",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495156",
+   "name": "野桃",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495156",
+   "name": "野桃",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60495156",
+   "name": "野桃",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495156",
+   "name": "野桃",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495156",
+   "name": "4AM・野桃_",
+   "season_id": "career_history",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495183",
+   "name": "WuGod",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495183",
+   "name": "AG・WuGod",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495212",
+   "name": "小海",
+   "season_id": "2025PEL_S1",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495227",
+   "name": "仰慕",
+   "season_id": "2024PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495229",
+   "name": "Allen",
+   "season_id": "2024PEL_S1",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495230",
+   "name": "白小纯",
+   "season_id": "2024PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495230",
+   "name": "白小纯",
+   "season_id": "2024PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495230",
+   "name": "白小纯",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60495230",
+   "name": "白小纯",
+   "season_id": "2025PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495230",
+   "name": "白小纯",
+   "season_id": "2026PEL_S1",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495230",
+   "name": "白小纯",
+   "season_id": "2026PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495230",
+   "name": "TJB・白小纯",
+   "season_id": "career_history",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495231",
+   "name": "怪咖",
+   "season_id": "2024PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495231",
+   "name": "怪咖",
+   "season_id": "2024PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495232",
+   "name": "LoongSkr",
+   "season_id": "2024PEL_S1",
+   "team_name": "上海NV"
+  },
+  {
+   "uid": "60495232",
+   "name": "LoongSkr",
+   "season_id": "2024PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495232",
+   "name": "LoongSkr",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495232",
+   "name": "LoongSkr",
+   "season_id": "2025PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495232",
+   "name": "LoongSkr",
+   "season_id": "2026PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495232",
+   "name": "LoongSkr",
+   "season_id": "2026PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495232",
+   "name": "VS・LoongSkr",
+   "season_id": "career_history",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495234",
+   "name": "北陌",
+   "season_id": "2024PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495234",
+   "name": "北陌",
+   "season_id": "2024PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495234",
+   "name": "北陌",
+   "season_id": "2025PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495234",
+   "name": "北陌",
+   "season_id": "2025PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495234",
+   "name": "北陌",
+   "season_id": "2026PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495234",
+   "name": "TT・北陌",
+   "season_id": "career_history",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495235",
+   "name": "BAY",
+   "season_id": "2024PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495235",
+   "name": "BAY",
+   "season_id": "2024PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495235",
+   "name": "BAY",
+   "season_id": "2025PEL_S1",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495235",
+   "name": "BAY",
+   "season_id": "2025PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495235",
+   "name": "BAY",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60495235",
+   "name": "BAY",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60495235",
+   "name": "WBG・BAY",
+   "season_id": "career_history",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60495236",
+   "name": "咚咚",
+   "season_id": "2024PEL_S1",
+   "team_name": "北京JDE"
+  },
+  {
+   "uid": "60495236",
+   "name": "咚咚",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495236",
+   "name": "咚咚",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60495236",
+   "name": "咚咚",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60495236",
+   "name": "咚咚",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60495236",
+   "name": "咚咚",
+   "season_id": "2026PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495236",
+   "name": "TEC・咚咚",
+   "season_id": "career_history",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495238",
+   "name": "Cypher5",
+   "season_id": "2024PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60495238",
+   "name": "Cypher5",
+   "season_id": "2025PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60495239",
+   "name": "思婷",
+   "season_id": "2024PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495239",
+   "name": "思婷",
+   "season_id": "2024PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495239",
+   "name": "思婷",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495239",
+   "name": "思婷",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495239",
+   "name": "思婷",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495239",
+   "name": "思婷",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495239",
+   "name": "TT・思婷",
+   "season_id": "career_history",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495240",
+   "name": "枫栩",
+   "season_id": "2024PEL_S1",
+   "team_name": "深圳狼队"
+  },
+  {
+   "uid": "60495240",
+   "name": "枫栩",
+   "season_id": "2024PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495240",
+   "name": "枫栩",
+   "season_id": "2025PEL_S1",
+   "team_name": "苏州KSG"
+  },
+  {
+   "uid": "60495240",
+   "name": "枫栩",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京DRG"
+  },
+  {
+   "uid": "60495240",
+   "name": "枫栩",
+   "season_id": "2026PEL_S1",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495240",
+   "name": "枫栩",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495240",
+   "name": "STE・枫栩",
+   "season_id": "career_history",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495241",
+   "name": "江肖忍",
+   "season_id": "2026PEL_S1",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60495241",
+   "name": "江肖忍",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60495241",
+   "name": "JDG・江肖忍",
+   "season_id": "career_history",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60495243",
+   "name": "仙崽",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495243",
+   "name": "仙崽",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495243",
+   "name": "仙崽",
+   "season_id": "2025PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495243",
+   "name": "仙崽",
+   "season_id": "2026PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495243",
+   "name": "仙崽",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495243",
+   "name": "AG・仙崽_",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495263",
+   "name": "空袭",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495263",
+   "name": "AG・空袭",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495271",
+   "name": "攻神",
+   "season_id": "2025PEL_S1",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495271",
+   "name": "攻神",
+   "season_id": "2025PEL_S2",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495281",
+   "name": "小林",
+   "season_id": "2025PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495281",
+   "name": "小林",
+   "season_id": "2025PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495300",
+   "name": "欣阳",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495300",
+   "name": "欣阳",
+   "season_id": "2026PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495300",
+   "name": "欣阳",
+   "season_id": "2026PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495300",
+   "name": "KONE・欣阳",
+   "season_id": "career_history",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495301",
+   "name": "恒",
+   "season_id": "2025PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495302",
+   "name": "思思",
+   "season_id": "2025PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495302",
+   "name": "思思",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京DRG"
+  },
+  {
+   "uid": "60495303",
+   "name": "Ferhad",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495304",
+   "name": "Frazer",
+   "season_id": "2024PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495305",
+   "name": "星y",
+   "season_id": "2025PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495305",
+   "name": "星y",
+   "season_id": "2026PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495305",
+   "name": "星y",
+   "season_id": "2026PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495305",
+   "name": "TJB・星y",
+   "season_id": "career_history",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495318",
+   "name": "欣楠",
+   "season_id": "2026PEL_S1",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60495318",
+   "name": "欣楠",
+   "season_id": "2026PEL_S2",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60495318",
+   "name": "WBG・欣楠",
+   "season_id": "career_history",
+   "team_name": "北京WBG"
+  },
+  {
+   "uid": "60495370",
+   "name": "星酱",
+   "season_id": "2026PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495370",
+   "name": "星酱",
+   "season_id": "2026PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495370",
+   "name": "VS・星酱",
+   "season_id": "career_history",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495390",
+   "name": "旧爱",
+   "season_id": "2025PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495390",
+   "name": "旧爱",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495390",
+   "name": "旧爱",
+   "season_id": "2026PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495390",
+   "name": "RW・旧爱",
+   "season_id": "career_history",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495398",
+   "name": "reaction",
+   "season_id": "2025PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495405",
+   "name": "叶白",
+   "season_id": "2025PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495423",
+   "name": "玖宝",
+   "season_id": "2026PEL_S1",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495423",
+   "name": "玖宝",
+   "season_id": "2026PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495423",
+   "name": "RW・玖宝",
+   "season_id": "career_history",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495429",
+   "name": "小年",
+   "season_id": "2025PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495436",
+   "name": "拿铁",
+   "season_id": "2025PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495438",
+   "name": "踢馆",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60495438",
+   "name": "KSG・踢馆",
+   "season_id": "career_history",
+   "team_name": "杭州KSG"
+  },
+  {
+   "uid": "60495443",
+   "name": "幕阳",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495443",
+   "name": "幕阳",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495443",
+   "name": "TC・幕阳",
+   "season_id": "career_history",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495445",
+   "name": "小冷",
+   "season_id": "2025PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495453",
+   "name": "殇璃",
+   "season_id": "2026PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495453",
+   "name": "ACT・殇璃_",
+   "season_id": "career_history",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495462",
+   "name": "凌",
+   "season_id": "2025PEL_S1",
+   "team_name": "河南JTeam"
+  },
+  {
+   "uid": "60495462",
+   "name": "凌",
+   "season_id": "2025PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495462",
+   "name": "凌",
+   "season_id": "2026PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495463",
+   "name": "Aching",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495463",
+   "name": "Aching",
+   "season_id": "2025PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495463",
+   "name": "Aching",
+   "season_id": "2026PEL_S1",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495463",
+   "name": "Aching",
+   "season_id": "2026PEL_S2",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495463",
+   "name": "Tianba・Aching",
+   "season_id": "career_history",
+   "team_name": "苏州Tianba"
+  },
+  {
+   "uid": "60495464",
+   "name": "星河",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495465",
+   "name": "稀",
+   "season_id": "2025PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495465",
+   "name": "稀",
+   "season_id": "2026PEL_S1",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495466",
+   "name": "昊昊",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495466",
+   "name": "昊昊",
+   "season_id": "2025PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495466",
+   "name": "昊昊",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495466",
+   "name": "昊昊",
+   "season_id": "2026PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495466",
+   "name": "VS・昊昊",
+   "season_id": "career_history",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495468",
+   "name": "Ruoxu",
+   "season_id": "2025PEL_S1",
+   "team_name": "广东DRG"
+  },
+  {
+   "uid": "60495468",
+   "name": "Ruoxu",
+   "season_id": "2025PEL_S2",
+   "team_name": "北京DRG"
+  },
+  {
+   "uid": "60495468",
+   "name": "Ruoxu",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60495468",
+   "name": "Ruoxu",
+   "season_id": "2026PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495468",
+   "name": "NV・Ruoxu",
+   "season_id": "career_history",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495470",
+   "name": "小神明",
+   "season_id": "2025PEL_S1",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495471",
+   "name": "金灵嫣",
+   "season_id": "2025PEL_S2",
+   "team_name": "西安SR"
+  },
+  {
+   "uid": "60495472",
+   "name": "枫纱",
+   "season_id": "2025PEL_S1",
+   "team_name": "北京KBG"
+  },
+  {
+   "uid": "60495473",
+   "name": "路飞",
+   "season_id": "2025PEL_S1",
+   "team_name": "深圳WBG"
+  },
+  {
+   "uid": "60495473",
+   "name": "路飞",
+   "season_id": "2025PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495473",
+   "name": "路飞",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495473",
+   "name": "路飞",
+   "season_id": "2026PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495473",
+   "name": "TEC・路飞",
+   "season_id": "career_history",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495498",
+   "name": "princess",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60495498",
+   "name": "Crab・公主",
+   "season_id": "career_history",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60495521",
+   "name": "晚吟",
+   "season_id": "2026PEL_S1",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60495521",
+   "name": "晚吟",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495521",
+   "name": "AG・晚吟",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495543",
+   "name": "叶柒",
+   "season_id": "2026PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495543",
+   "name": "ACT・叶柒",
+   "season_id": "career_history",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495575",
+   "name": "luck",
+   "season_id": "2025PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495575",
+   "name": "luck",
+   "season_id": "2026PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495575",
+   "name": "luck",
+   "season_id": "2026PEL_S2",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495575",
+   "name": "KONE・luck",
+   "season_id": "career_history",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495576",
+   "name": "Xin6",
+   "season_id": "2026PEL_S1",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495576",
+   "name": "KONE・Xin6_",
+   "season_id": "career_history",
+   "team_name": "无锡KONE"
+  },
+  {
+   "uid": "60495578",
+   "name": "为歌",
+   "season_id": "2025PEL_S2",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495578",
+   "name": "为歌",
+   "season_id": "2026PEL_S1",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495578",
+   "name": "为歌",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495578",
+   "name": "LGD・为歌",
+   "season_id": "career_history",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495582",
+   "name": "小雾",
+   "season_id": "2026PEL_S1",
+   "team_name": "北京JDG"
+  },
+  {
+   "uid": "60495582",
+   "name": "小雾",
+   "season_id": "2026PEL_S2",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60495582",
+   "name": "HHG・小雾",
+   "season_id": "career_history",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60495602",
+   "name": "清醒",
+   "season_id": "2025PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495602",
+   "name": "清醒",
+   "season_id": "2026PEL_S1",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495602",
+   "name": "清醒",
+   "season_id": "2026PEL_S2",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495602",
+   "name": "TT・清醒",
+   "season_id": "career_history",
+   "team_name": "广州TT"
+  },
+  {
+   "uid": "60495603",
+   "name": "星光",
+   "season_id": "2025PEL_S2",
+   "team_name": "山东ST"
+  },
+  {
+   "uid": "60495604",
+   "name": "魏无羡",
+   "season_id": "2026PEL_S2",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60495604",
+   "name": "LTG・魏无羡",
+   "season_id": "career_history",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60495605",
+   "name": "安颜",
+   "season_id": "2026PEL_S2",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60495605",
+   "name": "LTG・安颜",
+   "season_id": "career_history",
+   "team_name": "南京LTG"
+  },
+  {
+   "uid": "60495607",
+   "name": "后辈",
+   "season_id": "2026PEL_S1",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495608",
+   "name": "神辞",
+   "season_id": "2026PEL_S1",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60495608",
+   "name": "神辞",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60495608",
+   "name": "Crab・神辞",
+   "season_id": "career_history",
+   "team_name": "浙江Crab"
+  },
+  {
+   "uid": "60495609",
+   "name": "小锁",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495609",
+   "name": "4AM・小锁_",
+   "season_id": "career_history",
+   "team_name": "深圳4AM"
+  },
+  {
+   "uid": "60495610",
+   "name": "木艮",
+   "season_id": "2026PEL_S1",
+   "team_name": "广州TC"
+  },
+  {
+   "uid": "60495610",
+   "name": "木艮",
+   "season_id": "2026PEL_S2",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495610",
+   "name": "VS・木艮",
+   "season_id": "career_history",
+   "team_name": "江苏VS"
+  },
+  {
+   "uid": "60495611",
+   "name": "子枫",
+   "season_id": "2026PEL_S1",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495611",
+   "name": "子枫",
+   "season_id": "2026PEL_S2",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495611",
+   "name": "AG・子枫_",
+   "season_id": "career_history",
+   "team_name": "成都AG"
+  },
+  {
+   "uid": "60495612",
+   "name": "黑马",
+   "season_id": "2026PEL_S1",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495612",
+   "name": "黑马",
+   "season_id": "2026PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495612",
+   "name": "RW・黑马",
+   "season_id": "career_history",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495613",
+   "name": "混沌",
+   "season_id": "2026PEL_S1",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60495613",
+   "name": "混沌",
+   "season_id": "2026PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495613",
+   "name": "RW・混沌",
+   "season_id": "career_history",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495614",
+   "name": "梓熙",
+   "season_id": "2026PEL_S1",
+   "team_name": "青岛HHG"
+  },
+  {
+   "uid": "60495614",
+   "name": "梓熙",
+   "season_id": "2026PEL_S2",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495614",
+   "name": "RW・梓熙",
+   "season_id": "career_history",
+   "team_name": "上海RW"
+  },
+  {
+   "uid": "60495615",
+   "name": "利威尔",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495615",
+   "name": "利威尔",
+   "season_id": "2026PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495615",
+   "name": "TJB・利威尔",
+   "season_id": "career_history",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495616",
+   "name": "半兮",
+   "season_id": "2026PEL_S1",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495616",
+   "name": "半兮",
+   "season_id": "2026PEL_S2",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495616",
+   "name": "STE・半兮_",
+   "season_id": "career_history",
+   "team_name": "深圳STE"
+  },
+  {
+   "uid": "60495621",
+   "name": "夏",
+   "season_id": "2026PEL_S2",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495621",
+   "name": "NV・夏",
+   "season_id": "career_history",
+   "team_name": "福州NV"
+  },
+  {
+   "uid": "60495622",
+   "name": "锦鲤",
+   "season_id": "2026PEL_S2",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495622",
+   "name": "TJB・锦鲤_",
+   "season_id": "career_history",
+   "team_name": "江西TJB"
+  },
+  {
+   "uid": "60495623",
+   "name": "小C",
+   "season_id": "2026PEL_S2",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60495623",
+   "name": "ETK・小Cc",
+   "season_id": "career_history",
+   "team_name": "东莞ETK"
+  },
+  {
+   "uid": "60495624",
+   "name": "瑞rr",
+   "season_id": "2026PEL_S2",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495624",
+   "name": "RSG・瑞rr",
+   "season_id": "career_history",
+   "team_name": "浙江RSG"
+  },
+  {
+   "uid": "60495625",
+   "name": "心意",
+   "season_id": "2026PEL_S2",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495625",
+   "name": "ACT・心意",
+   "season_id": "career_history",
+   "team_name": "广东ACT"
+  },
+  {
+   "uid": "60495626",
+   "name": "仔仔",
+   "season_id": "2026PEL_S2",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495626",
+   "name": "LGD・仔仔",
+   "season_id": "career_history",
+   "team_name": "杭州LGD"
+  },
+  {
+   "uid": "60495728",
+   "name": "易枫",
+   "season_id": "2026PEL_S2",
+   "team_name": "湖南TEC"
+  },
+  {
+   "uid": "60495728",
+   "name": "TEC・易枫",
+   "season_id": "career_history",
+   "team_name": "湖南TEC"
+  }
+ ]
+}
