@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31",
+  "defaults": {
+    "source_priority": "cloud_first",
+    "merge": {
+      "policy": "keep_local",
+      "key": "id"
+    }
+  },
+  "datasets": {
+    "weapons": {
+      "version": "2026-12-31",
+      "source_priority": "cloud_first",
+      "path": "weapons_league_summary.csv",
+      "identity_path": "player_weapon_identity.json",
+      "caliber": {
+        "league": ["avg_hurt_to_people", "est_weapon_matches"],
+        "personal": ["avg_hurt", "est_player_matches"]
+      }
+    },
+    "players": {
+      "version": "draft",
+      "source_priority": "cloud_first",
+      "dir": "players",
+      "items": []
+    },
+    "teams": {
+      "version": "draft",
+      "source_priority": "cloud_first",
+      "dir": "teams",
+      "items": []
+    },
+    "international": {
+      "version": "draft",
+      "source_priority": "cloud_first",
+      "lazy": true,
+      "archives": []
+    }
+  }
+}
