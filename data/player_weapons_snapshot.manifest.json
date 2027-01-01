@@ -1,0 +1,91 @@
+{
+  "source_snapshot": "pely_snapshot:weapon_data",
+  "full_path": "data/player_weapons_snapshot.csv",
+  "total_rows": 55993,
+  "shards": [
+    {
+      "season_id": "2021PEL_S1",
+      "path": "data/player_weapons_snapshot/2021PEL_S1.csv",
+      "rows": 2924,
+      "bytes": 222876
+    },
+    {
+      "season_id": "2021PEL_S2",
+      "path": "data/player_weapons_snapshot/2021PEL_S2.csv",
+      "rows": 3068,
+      "bytes": 233781
+    },
+    {
+      "season_id": "2021PEL_S3",
+      "path": "data/player_weapons_snapshot/2021PEL_S3.csv",
+      "rows": 3617,
+      "bytes": 274622
+    },
+    {
+      "season_id": "2021PEL_S4",
+      "path": "data/player_weapons_snapshot/2021PEL_S4.csv",
+      "rows": 2954,
+      "bytes": 241785
+    },
+    {
+      "season_id": "2022PEL_S1",
+      "path": "data/player_weapons_snapshot/2022PEL_S1.csv",
+      "rows": 3600,
+      "bytes": 296583
+    },
+    {
+      "season_id": "2022PEL_S2",
+      "path": "data/player_weapons_snapshot/2022PEL_S2.csv",
+      "rows": 3500,
+      "bytes": 288211
+    },
+    {
+      "season_id": "2023PEL_S1",
+      "path": "data/player_weapons_snapshot/2023PEL_S1.csv",
+      "rows": 4291,
+      "bytes": 353309
+    },
+    {
+      "season_id": "2023PEL_S2",
+      "path": "data/player_weapons_snapshot/2023PEL_S2.csv",
+      "rows": 4197,
+      "bytes": 344707
+    },
+    {
+      "season_id": "2024PEL_S1",
+      "path": "data/player_weapons_snapshot/2024PEL_S1.csv",
+      "rows": 4269,
+      "bytes": 351247
+    },
+    {
+      "season_id": "2024PEL_S2",
+      "path": "data/player_weapons_snapshot/2024PEL_S2.csv",
+      "rows": 3933,
+      "bytes": 322891
+    },
+    {
+      "season_id": "2025PEL_S1",
+      "path": "data/player_weapons_snapshot/2025PEL_S1.csv",
+      "rows": 4400,
+      "bytes": 361590
+    },
+    {
+      "season_id": "2025PEL_S2",
+      "path": "data/player_weapons_snapshot/2025PEL_S2.csv",
+      "rows": 4879,
+      "bytes": 399599
+    },
+    {
+      "season_id": "2026PEL_S1",
+      "path": "data/player_weapons_snapshot/2026PEL_S1.csv",
+      "rows": 4871,
+      "bytes": 400016
+    },
+    {
+      "season_id": "2026PEL_S2",
+      "path": "data/player_weapons_snapshot/2026PEL_S2.csv",
+      "rows": 5490,
+      "bytes": 451866
+    }
+  ]
+}
