@@ -1,0 +1,52 @@
+[
+    {
+        "file":  "pmgc_2026_gauntlet_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "b3e09bf6d7a7dbad137971818fadde41edcaf689cb21733cedd9d1a2b9bb05c0"
+    },
+    {
+        "file":  "pmgc_2026_group_stage_group_green_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "b8af43b87996b79f8478476aa613583280d7ae11799539c8447e50966dde7a26"
+    },
+    {
+        "file":  "pmgc_2026_group_stage_group_red_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "f9eaa71946da121918a6ede025c5dcff13bfaaa190695b3a43c32da7000cedde"
+    },
+    {
+        "file":  "pmgc_2026_last_chance_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "204b8c85bc459c52baa9518db74fbc7f016a38ec4cf732bda39c681198ca95bb"
+    },
+    {
+        "file":  "pmgc_2026_grand_finals_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "49e911c516df60062ab619b3fc3eb947199a3849ffa46010c82bd0f30a439058"
+    },
+    {
+        "file":  "pmgc_2026_gauntlet_v1_full.json",
+        "rows":  66,
+        "sha256":  "e66f253c7449a2edf43ac093f594746d3853d297e1251916f03231ff2136ea60"
+    },
+    {
+        "file":  "pmgc_2026_group_stage_group_green_v1_full.json",
+        "rows":  64,
+        "sha256":  "7ab8b269e7ae563c6b419697b5512fe54675eeb7f74ba3b7dffbb4c4c12d6334"
+    },
+    {
+        "file":  "pmgc_2026_group_stage_group_red_v1_full.json",
+        "rows":  68,
+        "sha256":  "537d6ea0c0a6dae929d198804a382cac86be992c1f2a12167815630b3ae0d02a"
+    },
+    {
+        "file":  "pmgc_2026_last_chance_v1_full.json",
+        "rows":  67,
+        "sha256":  "015f0c89d67e0e11b3b25d0ae8fa78e36721ec0c7d4f4e9aec6e6838c87c9a09"
+    },
+    {
+        "file":  "pmgc_2026_grand_finals_v1_full.json",
+        "rows":  65,
+        "sha256":  "99b436daf424ed448647b9133bdacfa9496c9157dab52c5fe5886d7ce97fff83"
+    }
+]
