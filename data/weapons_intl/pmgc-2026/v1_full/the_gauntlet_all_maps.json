@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2026",
+    "event_name": "PMGC 2026",
+    "stage": "The Gauntlet",
+    "group": "All Groups",
+    "map": "ALL",
+    "scope_type": "all_maps",
+    "overview": {
+      "total_weapon_finishes": 631,
+      "total_weapon_knocks": 693,
+      "utility_eliminations": 40
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 214,
+      "finishes": 217,
+      "points": 217
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 2,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 125,
+      "finishes": 134,
+      "points": 134
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 3,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 82,
+      "finishes": 88,
+      "points": 88
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 4,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 91,
+      "finishes": 33,
+      "points": 33
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 5,
+      "weapon_name": "SCAR-L Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 36,
+      "finishes": 28,
+      "points": 28
+    }
+  ]
+}

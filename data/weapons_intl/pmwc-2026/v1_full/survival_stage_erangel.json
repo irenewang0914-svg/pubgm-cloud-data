@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmwc-2026",
+    "event_name": "PMWC 2026",
+    "stage": "Survival Stage",
+    "group": "All Groups",
+    "map": "Erangel",
+    "scope_type": "single_map",
+    "overview": {
+      "total_weapon_finishes": 272,
+      "total_weapon_knocks": 257,
+      "utility_eliminations": 31
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 90,
+      "finishes": 90,
+      "points": 90
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 2,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 48,
+      "finishes": 60,
+      "points": 60
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 3,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 32,
+      "finishes": 25,
+      "points": 25
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 4,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 20,
+      "finishes": 24,
+      "points": 24
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 5,
+      "weapon_name": "SCAR-L Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 18,
+      "finishes": 13,
+      "points": 13
+    }
+  ]
+}

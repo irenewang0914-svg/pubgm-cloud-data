@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2026",
+    "event_name": "PMGC 2026",
+    "stage": "The Gauntlet",
+    "group": "All Groups",
+    "map": "Miramar",
+    "scope_type": "single_map",
+    "overview": {
+      "total_weapon_finishes": 181,
+      "total_weapon_knocks": 194,
+      "utility_eliminations": 9
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 62,
+      "finishes": 60,
+      "points": 60
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 2,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 47,
+      "finishes": 53,
+      "points": 53
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 3,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 28,
+      "finishes": 7,
+      "points": 7
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 4,
+      "weapon_name": "DBS Shotgun",
+      "item_type": "weapon",
+      "knocks": 13,
+      "finishes": 21,
+      "points": 21
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 5,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 9,
+      "finishes": 15,
+      "points": 15
+    }
+  ]
+}

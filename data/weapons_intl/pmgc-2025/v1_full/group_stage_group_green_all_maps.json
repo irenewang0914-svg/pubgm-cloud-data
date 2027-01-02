@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2025",
+    "event_name": "PMGC 2025",
+    "stage": "Group Stage - Group Green",
+    "group": "All Groups",
+    "map": "ALL",
+    "scope_type": "all_maps",
+    "overview": {
+      "total_weapon_finishes": 949,
+      "total_weapon_knocks": 903,
+      "utility_eliminations": 93
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Group Stage - Group Green",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 1,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 302,
+      "finishes": 315,
+      "points": 315
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Group Stage - Group Green",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 2,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 115,
+      "finishes": 139,
+      "points": 139
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Group Stage - Group Green",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 3,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 101,
+      "finishes": 124,
+      "points": 124
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Group Stage - Group Green",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 4,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 124,
+      "finishes": 84,
+      "points": 84
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Group Stage - Group Green",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 5,
+      "weapon_name": "SCAR-L Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 62,
+      "finishes": 64,
+      "points": 64
+    }
+  ]
+}

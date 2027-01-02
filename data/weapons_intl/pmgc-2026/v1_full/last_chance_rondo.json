@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2026",
+    "event_name": "PMGC 2026",
+    "stage": "Last Chance",
+    "group": "All Groups",
+    "map": "Rondo",
+    "scope_type": "single_map",
+    "overview": {
+      "total_weapon_finishes": 162,
+      "total_weapon_knocks": 183,
+      "utility_eliminations": 12
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Rondo",
+      "scope_type": "single_map",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 62,
+      "finishes": 58,
+      "points": 58
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Rondo",
+      "scope_type": "single_map",
+      "rank": 2,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 32,
+      "finishes": 35,
+      "points": 35
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Rondo",
+      "scope_type": "single_map",
+      "rank": 3,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 21,
+      "finishes": 20,
+      "points": 20
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Rondo",
+      "scope_type": "single_map",
+      "rank": 4,
+      "weapon_name": "JS9 SMG",
+      "item_type": "weapon",
+      "knocks": 16,
+      "finishes": 14,
+      "points": 14
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Rondo",
+      "scope_type": "single_map",
+      "rank": 5,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 19,
+      "finishes": 9,
+      "points": 9
+    }
+  ]
+}

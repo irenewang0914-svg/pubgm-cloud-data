@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2026",
+    "event_name": "PMGC 2026",
+    "stage": "Grand Finals",
+    "group": "All Groups",
+    "map": "Erangel",
+    "scope_type": "single_map",
+    "overview": {
+      "total_weapon_finishes": 440,
+      "total_weapon_knocks": 454,
+      "utility_eliminations": 42
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 161,
+      "finishes": 154,
+      "points": 154
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 2,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 69,
+      "finishes": 54,
+      "points": 54
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 3,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 59,
+      "finishes": 37,
+      "points": 37
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 4,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 44,
+      "finishes": 41,
+      "points": 41
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 5,
+      "weapon_name": "DBS Shotgun",
+      "item_type": "weapon",
+      "knocks": 27,
+      "finishes": 42,
+      "points": 42
+    }
+  ]
+}

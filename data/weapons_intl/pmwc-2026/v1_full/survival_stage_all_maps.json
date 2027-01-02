@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmwc-2026",
+    "event_name": "PMWC 2026",
+    "stage": "Survival Stage",
+    "group": "All Groups",
+    "map": "ALL",
+    "scope_type": "all_maps",
+    "overview": {
+      "total_weapon_finishes": 634,
+      "total_weapon_knocks": 636,
+      "utility_eliminations": 63
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 192,
+      "finishes": 193,
+      "points": 193
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 2,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 118,
+      "finishes": 129,
+      "points": 129
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 3,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 93,
+      "finishes": 53,
+      "points": 53
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 4,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 52,
+      "finishes": 77,
+      "points": 77
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Survival Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 5,
+      "weapon_name": "UMP45 SMG",
+      "item_type": "weapon",
+      "knocks": 22,
+      "finishes": 27,
+      "points": 27
+    }
+  ]
+}

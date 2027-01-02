@@ -1,0 +1,87 @@
+{
+    "event_id":  "pmgc-2026",
+    "event_name":  "PMGC 2026",
+    "version":  "v1_full",
+    "shards":  [
+                   {
+                       "file":  "grand_finals_all_maps.json",
+                       "sha256":  "7bf37bf0a0e4f5a1894a0ae12ec6156e137f697ac1e8973a5fb7c73cdef951ea",
+                       "bytes":  1835
+                   },
+                   {
+                       "file":  "grand_finals_erangel.json",
+                       "sha256":  "e7603e41e8c04d6bf104c5d0c3b100fe57e123b0f37342ce941c136a17007e77",
+                       "bytes":  1865
+                   },
+                   {
+                       "file":  "grand_finals_miramar.json",
+                       "sha256":  "945ee6bb4e03f9dd523578298d217ef049d2b5536c48766d092ade116c5b388d",
+                       "bytes":  1862
+                   },
+                   {
+                       "file":  "grand_finals_rondo.json",
+                       "sha256":  "dbd39d8e4be823f4b5bbe3f1b9296d67c9e52e741e4e74eb81d18e9844cddae8",
+                       "bytes":  1847
+                   },
+                   {
+                       "file":  "group_stage_all_maps.json",
+                       "sha256":  "9b5d2e698aa58b944ac17396cbfbdb9abc935fd7ca87c21254e0ae277569997e",
+                       "bytes":  1833
+                   },
+                   {
+                       "file":  "group_stage_erangel.json",
+                       "sha256":  "55d8dd1b1325673ac8c00d091922b8971411997cac962974f264382d21d1abcc",
+                       "bytes":  1871
+                   },
+                   {
+                       "file":  "group_stage_miramar.json",
+                       "sha256":  "ce8756b1c9b9e062bbc9d5debb18bd76808852f4950ae978de6f9fa979dbb28d",
+                       "bytes":  1857
+                   },
+                   {
+                       "file":  "group_stage_rondo.json",
+                       "sha256":  "ea897ddea76267dc0909ef81ceb5815b404c678a6bf06a4e0bd22a0623b0980a",
+                       "bytes":  1843
+                   },
+                   {
+                       "file":  "last_chance_all_maps.json",
+                       "sha256":  "8900d6f6c3b4e6e390f33d366091fbc1c597cca53fe60c060516780ff1a7bcfe",
+                       "bytes":  1837
+                   },
+                   {
+                       "file":  "last_chance_erangel.json",
+                       "sha256":  "6e70c048a5b37b631d23e2e77697e37f46d665a8f4a05cb48561e51dcc0badfb",
+                       "bytes":  1865
+                   },
+                   {
+                       "file":  "last_chance_miramar.json",
+                       "sha256":  "9118dba714e81f7e38c60250126d0a42c617975952cda2dc6709f76d6a7009d1",
+                       "bytes":  1855
+                   },
+                   {
+                       "file":  "last_chance_rondo.json",
+                       "sha256":  "4a3079f4c2b7e9c46ab6d2caaf55fe55da584c3975eeca56ed71409fa1dc5683",
+                       "bytes":  1838
+                   },
+                   {
+                       "file":  "the_gauntlet_all_maps.json",
+                       "sha256":  "202b74ddbb64ee8c572b0f97a6bab6f9f607709af66e27a83cff1eda387786c5",
+                       "bytes":  1841
+                   },
+                   {
+                       "file":  "the_gauntlet_erangel.json",
+                       "sha256":  "1ce5ca704bf511bb255874f36e3008adf82a18881da0eaf72bd86b9bfecdd3e1",
+                       "bytes":  1871
+                   },
+                   {
+                       "file":  "the_gauntlet_miramar.json",
+                       "sha256":  "c52d5c3b8d34065341560f5240facf62d24d17a9d57cc28d124e79f9a584feec",
+                       "bytes":  1858
+                   },
+                   {
+                       "file":  "the_gauntlet_rondo.json",
+                       "sha256":  "065938f578fd1069da76fa9c0317b240607eeab736e6cfd1fd7382cb65ba2aa1",
+                       "bytes":  1844
+                   }
+               ]
+}

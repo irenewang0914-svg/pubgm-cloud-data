@@ -1,0 +1,107 @@
+{
+    "event_id":  "pmgc-2025",
+    "event_name":  "PMGC 2025",
+    "version":  "v1_full",
+    "shards":  [
+                   {
+                       "file":  "grand_finals_all_maps.json",
+                       "sha256":  "b54e883a01e148fab95bcc602f2155b115c34d49b5814cd22f3d7cfd90512670",
+                       "bytes":  1845
+                   },
+                   {
+                       "file":  "grand_finals_erangel.json",
+                       "sha256":  "e2617c7ebd7bc77a0e5e1f5fa477d2804d9648a4248ea1f7457078ae5580ae17",
+                       "bytes":  1874
+                   },
+                   {
+                       "file":  "grand_finals_miramar.json",
+                       "sha256":  "9c6fec2d97036f35e486685ef2666eab55b97a27da20032c7c897e2224334834",
+                       "bytes":  1879
+                   },
+                   {
+                       "file":  "grand_finals_rondo.json",
+                       "sha256":  "9020309bfebfddaac0811c514715a1477b2d6b68e05db6086359657be4d150b0",
+                       "bytes":  1845
+                   },
+                   {
+                       "file":  "group_stage_group_green_all_maps.json",
+                       "sha256":  "5596cbe73734f462b23046dbb8ad92f4575d8a27624ff60b06ff7aae2b0a3adf",
+                       "bytes":  1923
+                   },
+                   {
+                       "file":  "group_stage_group_green_erangel.json",
+                       "sha256":  "28511bce5a33721eb25f3d22d0dfa909bd4e40c1f4388697bde70ec29b4fb406",
+                       "bytes":  1952
+                   },
+                   {
+                       "file":  "group_stage_group_green_miramar.json",
+                       "sha256":  "859cb7a128f0e839a7dc262586c1c0035c8d83d898ddb89e68925fdf913c7889",
+                       "bytes":  1952
+                   },
+                   {
+                       "file":  "group_stage_group_green_rondo.json",
+                       "sha256":  "2a11c0f0c899b379c0d371c17813548195074b71e6e85b2ef0957124850d0ccb",
+                       "bytes":  1932
+                   },
+                   {
+                       "file":  "group_stage_group_red_all_maps.json",
+                       "sha256":  "9e1faf42b6fa4c0af9a8ac889a612db9307b2ebb663093a25ca1b69aacef0b91",
+                       "bytes":  1907
+                   },
+                   {
+                       "file":  "group_stage_group_red_erangel.json",
+                       "sha256":  "eba0778088db7d9bbfb90194e0287a1e951598b376a86b4f9a9e969dcd3b3356",
+                       "bytes":  1938
+                   },
+                   {
+                       "file":  "group_stage_group_red_miramar.json",
+                       "sha256":  "3f1c15ebecdfcd3d154ad48c4feacb65526d207785f84361fe6ff8bf15a2bd5a",
+                       "bytes":  1940
+                   },
+                   {
+                       "file":  "group_stage_group_red_rondo.json",
+                       "sha256":  "5b6a778c383926848d8a0761e8494e4a4fb65d156bf5cd2095e1039fd47eb614",
+                       "bytes":  1912
+                   },
+                   {
+                       "file":  "last_chance_all_maps.json",
+                       "sha256":  "ab95b835091bd6183b6ad4e8f8f5470d2465295491e8f0e29951443eaca337d0",
+                       "bytes":  1832
+                   },
+                   {
+                       "file":  "last_chance_erangel.json",
+                       "sha256":  "9328772d7ac5ccf87ead661ef9886f013e408e0bd712deca195fef20a0857592",
+                       "bytes":  1868
+                   },
+                   {
+                       "file":  "last_chance_miramar.json",
+                       "sha256":  "f6337caa6019ae66030af68260b4a5ca6df65071d311deea96b3eb949bf060cd",
+                       "bytes":  1868
+                   },
+                   {
+                       "file":  "last_chance_rondo.json",
+                       "sha256":  "e868550f3d38a337be23fb39800d1182dbc0b88b8d1ffc3f90851d4c5cc2270a",
+                       "bytes":  1847
+                   },
+                   {
+                       "file":  "the_gauntlet_all_maps.json",
+                       "sha256":  "622a0b9dec3de05f5b2f7a38d0fffefb6d86764bbb130ae219ead97b98e8794b",
+                       "bytes":  1836
+                   },
+                   {
+                       "file":  "the_gauntlet_erangel.json",
+                       "sha256":  "e62fa1145f0fdc6134d4fa7ceae750f21bae0cbaedb6e68d388a93cc63b58bdf",
+                       "bytes":  1865
+                   },
+                   {
+                       "file":  "the_gauntlet_miramar.json",
+                       "sha256":  "f4532c744ba5da65264ecae8f6e6f699cc022a93835feb09507f5556efdef209",
+                       "bytes":  1865
+                   },
+                   {
+                       "file":  "the_gauntlet_rondo.json",
+                       "sha256":  "16728819c775a7fcd72c3354119eba50ef8f9b59e5b0f8b79a6024b49a1c164d",
+                       "bytes":  1843
+                   }
+               ]
+}

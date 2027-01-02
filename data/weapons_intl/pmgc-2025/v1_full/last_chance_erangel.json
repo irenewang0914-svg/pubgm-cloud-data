@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2025",
+    "event_name": "PMGC 2025",
+    "stage": "Last Chance",
+    "group": "All Groups",
+    "map": "Erangel",
+    "scope_type": "single_map",
+    "overview": {
+      "total_weapon_finishes": 279,
+      "total_weapon_knocks": 301,
+      "utility_eliminations": 20
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 1,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 102,
+      "finishes": 101,
+      "points": 101
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 2,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 40,
+      "finishes": 43,
+      "points": 43
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 3,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 48,
+      "finishes": 18,
+      "points": 18
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 4,
+      "weapon_name": "SCAR-L Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 27,
+      "finishes": 34,
+      "points": 34
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Last Chance",
+      "group": "All Groups",
+      "map": "Erangel",
+      "scope_type": "single_map",
+      "rank": 5,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 24,
+      "finishes": 26,
+      "points": 26
+    }
+  ]
+}

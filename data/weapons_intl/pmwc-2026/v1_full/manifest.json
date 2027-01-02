@@ -1,0 +1,67 @@
+{
+    "event_id":  "pmwc-2026",
+    "event_name":  "PMWC 2026",
+    "version":  "v1_full",
+    "shards":  [
+                   {
+                       "file":  "grand_finals_all_maps.json",
+                       "sha256":  "b472a9c6d2e0902ac7f02afb6fef34a971421efdfd4546c088b6d4f1f4df4b60",
+                       "bytes":  1833
+                   },
+                   {
+                       "file":  "grand_finals_erangel.json",
+                       "sha256":  "8f62f2892f3848a9caef22aef7d7163084b20a944ff80864a7af6c8dba069b75",
+                       "bytes":  1867
+                   },
+                   {
+                       "file":  "grand_finals_miramar.json",
+                       "sha256":  "eaff95fb7984690388d40973f09fc8391f2761a85982ce1b4ec8deb26f254b38",
+                       "bytes":  1871
+                   },
+                   {
+                       "file":  "grand_finals_rondo.json",
+                       "sha256":  "aec6702c813035f4f53cb0d2eae05e0dd158c21b81dbe779ae728e769e6d606f",
+                       "bytes":  1849
+                   },
+                   {
+                       "file":  "group_stage_all_maps.json",
+                       "sha256":  "8bc3cb3c4d6679b561f0f5ddf027a8e91a6caf127a2f2a8a4d23c0a1a23302d3",
+                       "bytes":  1840
+                   },
+                   {
+                       "file":  "group_stage_erangel.json",
+                       "sha256":  "3443e544a8fa76ec465ac1b8bd18fde9636960a24e7837083a8741705fa7738f",
+                       "bytes":  1860
+                   },
+                   {
+                       "file":  "group_stage_miramar.json",
+                       "sha256":  "817a5e4c17280157d6348ece989192457bacb5730ae1a6e0a1a778cb12373c3e",
+                       "bytes":  1865
+                   },
+                   {
+                       "file":  "group_stage_rondo.json",
+                       "sha256":  "017ab782546daeffbe99c70bb52e978d5a01b439b33c13db2efaa69980a0b971",
+                       "bytes":  1845
+                   },
+                   {
+                       "file":  "survival_stage_all_maps.json",
+                       "sha256":  "07805c539ef1355ca58e7ff4c797968fc56629717528ebae6ab75e0cbbb98ddc",
+                       "bytes":  1842
+                   },
+                   {
+                       "file":  "survival_stage_erangel.json",
+                       "sha256":  "98dc57a9cfd55a0d844e46daf4b6b9b208e90dde211aa1d8a97826dbb926b1f4",
+                       "bytes":  1883
+                   },
+                   {
+                       "file":  "survival_stage_miramar.json",
+                       "sha256":  "151adb0401b9b4e46b099e8760b9d8ec2d9cafab61de31744f84ff39288a8c77",
+                       "bytes":  1873
+                   },
+                   {
+                       "file":  "survival_stage_rondo.json",
+                       "sha256":  "8ae8e0d8f7baa4b03f89eee9ad3d5e397a2aacf06a7de9faed8aafe4e5bbdb4e",
+                       "bytes":  1858
+                   }
+               ]
+}

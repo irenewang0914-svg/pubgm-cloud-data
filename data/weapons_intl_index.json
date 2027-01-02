@@ -1,0 +1,20 @@
+[
+    {
+        "event_id":  "pmgc-2026",
+        "event_name":  "PMGC 2026",
+        "version":  "v1_full",
+        "manifest_path":  "data/weapons_intl/pmgc-2026/v1_full/manifest.json"
+    },
+    {
+        "event_id":  "pmwc-2026",
+        "event_name":  "PMWC 2026",
+        "version":  "v1_full",
+        "manifest_path":  "data/weapons_intl/pmwc-2026/v1_full/manifest.json"
+    },
+    {
+        "event_id":  "pmgc-2025",
+        "event_name":  "PMGC 2025",
+        "version":  "v1_full",
+        "manifest_path":  "data/weapons_intl/pmgc-2025/v1_full/manifest.json"
+    }
+]

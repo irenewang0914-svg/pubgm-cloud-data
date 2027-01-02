@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2025",
+    "event_name": "PMGC 2025",
+    "stage": "The Gauntlet",
+    "group": "All Groups",
+    "map": "ALL",
+    "scope_type": "all_maps",
+    "overview": {
+      "total_weapon_finishes": 879,
+      "total_weapon_knocks": 991,
+      "utility_eliminations": 76
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2025",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 1,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 295,
+      "finishes": 286,
+      "points": 286
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 2,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 163,
+      "finishes": 70,
+      "points": 70
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 3,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 110,
+      "finishes": 119,
+      "points": 119
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 4,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 120,
+      "finishes": 107,
+      "points": 107
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "The Gauntlet",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 5,
+      "weapon_name": "DBS Shotgun",
+      "item_type": "weapon",
+      "knocks": 54,
+      "finishes": 67,
+      "points": 67
+    }
+  ]
+}

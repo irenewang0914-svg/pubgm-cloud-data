@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2025",
+    "event_name": "PMGC 2025",
+    "stage": "Grand Finals",
+    "group": "All Groups",
+    "map": "Miramar",
+    "scope_type": "single_map",
+    "overview": {
+      "total_weapon_finishes": 273,
+      "total_weapon_knocks": 272,
+      "utility_eliminations": 26
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 1,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 110,
+      "finishes": 119,
+      "points": 119
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 2,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 36,
+      "finishes": 19,
+      "points": 19
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 3,
+      "weapon_name": "SCAR-L Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 28,
+      "finishes": 26,
+      "points": 26
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 4,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 17,
+      "finishes": 23,
+      "points": 23
+    },
+    {
+      "event_id": "pmgc-2025",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "Miramar",
+      "scope_type": "single_map",
+      "rank": 5,
+      "weapon_name": "Mini-14 DMR",
+      "item_type": "weapon",
+      "knocks": 11,
+      "finishes": 17,
+      "points": 17
+    }
+  ]
+}

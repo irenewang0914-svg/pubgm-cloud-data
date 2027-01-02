@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmwc-2026",
+    "event_name": "PMWC 2026",
+    "stage": "Grand Finals",
+    "group": "All Groups",
+    "map": "ALL",
+    "scope_type": "all_maps",
+    "overview": {
+      "total_weapon_finishes": 870,
+      "total_weapon_knocks": 855,
+      "utility_eliminations": 87
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 229,
+      "finishes": 253,
+      "points": 253
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 2,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 181,
+      "finishes": 201,
+      "points": 201
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 3,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 141,
+      "finishes": 69,
+      "points": 69
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 4,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 76,
+      "finishes": 90,
+      "points": 90
+    },
+    {
+      "event_id": "pmwc-2026",
+      "stage": "Grand Finals",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 5,
+      "weapon_name": "DBS Shotgun",
+      "item_type": "weapon",
+      "knocks": 33,
+      "finishes": 38,
+      "points": 38
+    }
+  ]
+}

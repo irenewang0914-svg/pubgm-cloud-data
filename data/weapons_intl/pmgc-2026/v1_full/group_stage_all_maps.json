@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "event_id": "pmgc-2026",
+    "event_name": "PMGC 2026",
+    "stage": "Group Stage",
+    "group": "All Groups",
+    "map": "ALL",
+    "scope_type": "all_maps",
+    "overview": {
+      "total_weapon_finishes": 1282,
+      "total_weapon_knocks": 1374,
+      "utility_eliminations": 105
+    }
+  },
+  "rows": [
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Group Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 1,
+      "weapon_name": "AUG A3",
+      "item_type": "weapon",
+      "knocks": 411,
+      "finishes": 381,
+      "points": 381
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Group Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 2,
+      "weapon_name": "M416 Assault Rifle",
+      "item_type": "weapon",
+      "knocks": 262,
+      "finishes": 246,
+      "points": 246
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Group Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 3,
+      "weapon_name": "S12K Shotgun",
+      "item_type": "weapon",
+      "knocks": 141,
+      "finishes": 168,
+      "points": 168
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Group Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 4,
+      "weapon_name": "Frag Grenade",
+      "item_type": "utility",
+      "knocks": 192,
+      "finishes": 91,
+      "points": 91
+    },
+    {
+      "event_id": "pmgc-2026",
+      "stage": "Group Stage",
+      "group": "All Groups",
+      "map": "ALL",
+      "scope_type": "all_maps",
+      "rank": 5,
+      "weapon_name": "DBS Shotgun",
+      "item_type": "weapon",
+      "knocks": 70,
+      "finishes": 99,
+      "points": 99
+    }
+  ]
+}
