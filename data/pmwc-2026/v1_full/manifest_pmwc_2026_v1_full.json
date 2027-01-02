@@ -1,72 +1,42 @@
-{
-    "event_id":  "pmwc-2026",
-    "schema":  "v1_full",
-    "updated_at":  "2027-01-02T11:51:37Z",
-    "total_files":  8,
-    "files":  [
-                  {
-                      "file":  "pmwc_2026_grand_finals_players_v1_full.json",
-                      "type":  "players",
-                      "rows":  68,
-                      "bytes":  69444,
-                      "sha256":  "8a3e6844c4c7981a554d9fd4f5f2ead111fca874331234c9a5a869258258dc20",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  },
-                  {
-                      "file":  "pmwc_2026_grand_finals_teams_v1_full.json",
-                      "type":  "teams",
-                      "rows":  16,
-                      "bytes":  20079,
-                      "sha256":  "3e93be403faa3c0236da01c45342fd40cf51334824589037f286a9fe6e77bb88",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  },
-                  {
-                      "file":  "pmwc_2026_group_stage_group_a_players_v1_full.json",
-                      "type":  "players",
-                      "rows":  65,
-                      "bytes":  67313,
-                      "sha256":  "2efcd09239e329076c0a3d1a393bceb73ca6f577ed7bffbf480732c606c2f228",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  },
-                  {
-                      "file":  "pmwc_2026_group_stage_group_a_teams_v1_full.json",
-                      "type":  "teams",
-                      "rows":  16,
-                      "bytes":  20215,
-                      "sha256":  "30cd6dc97d78e315f16679e875bcd4c5e3c6d46aeb20fe3748865d9af51c7852",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  },
-                  {
-                      "file":  "pmwc_2026_group_stage_group_b_players_v1_full.json",
-                      "type":  "players",
-                      "rows":  66,
-                      "bytes":  68342,
-                      "sha256":  "361d0a51d426e21ffd59813991c33dbd0ceab87a2a2bed3fa96cbdaca1d2a830",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  },
-                  {
-                      "file":  "pmwc_2026_group_stage_group_b_teams_v1_full.json",
-                      "type":  "teams",
-                      "rows":  16,
-                      "bytes":  20244,
-                      "sha256":  "32325151512659972a06e152f2f2ff9dfef084659ab95f2ee91c76950f809420",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  },
-                  {
-                      "file":  "pmwc_2026_survival_stage_players_v1_full.json",
-                      "type":  "players",
-                      "rows":  66,
-                      "bytes":  67814,
-                      "sha256":  "8c510ba753e7066f81d48946c147fadca225d4ed2a1e9e9efbfa4544e41371b7",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  },
-                  {
-                      "file":  "pmwc_2026_survival_stage_teams_v1_full.json",
-                      "type":  "teams",
-                      "rows":  16,
-                      "bytes":  20048,
-                      "sha256":  "634b14a5e9cfb37741b268ab6f0a834dfa1839ee056a6d54c1d945306447b1e6",
-                      "source_trace":  "P1_official+P2_liquipedia_supplement+P3_esportsamaze_total"
-                  }
-              ]
-}
+[
+    {
+        "file":  "pmwc_2026_grand_finals_players_v1_full.json",
+        "rows":  68,
+        "sha256":  "8a3e6844c4c7981a554d9fd4f5f2ead111fca874331234c9a5a869258258dc20"
+    },
+    {
+        "file":  "pmwc_2026_grand_finals_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "3e93be403faa3c0236da01c45342fd40cf51334824589037f286a9fe6e77bb88"
+    },
+    {
+        "file":  "pmwc_2026_group_stage_group_a_players_v1_full.json",
+        "rows":  65,
+        "sha256":  "2efcd09239e329076c0a3d1a393bceb73ca6f577ed7bffbf480732c606c2f228"
+    },
+    {
+        "file":  "pmwc_2026_group_stage_group_a_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "30cd6dc97d78e315f16679e875bcd4c5e3c6d46aeb20fe3748865d9af51c7852"
+    },
+    {
+        "file":  "pmwc_2026_group_stage_group_b_players_v1_full.json",
+        "rows":  66,
+        "sha256":  "361d0a51d426e21ffd59813991c33dbd0ceab87a2a2bed3fa96cbdaca1d2a830"
+    },
+    {
+        "file":  "pmwc_2026_group_stage_group_b_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "32325151512659972a06e152f2f2ff9dfef084659ab95f2ee91c76950f809420"
+    },
+    {
+        "file":  "pmwc_2026_survival_stage_players_v1_full.json",
+        "rows":  66,
+        "sha256":  "8c510ba753e7066f81d48946c147fadca225d4ed2a1e9e9efbfa4544e41371b7"
+    },
+    {
+        "file":  "pmwc_2026_survival_stage_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "634b14a5e9cfb37741b268ab6f0a834dfa1839ee056a6d54c1d945306447b1e6"
+    }
+]
