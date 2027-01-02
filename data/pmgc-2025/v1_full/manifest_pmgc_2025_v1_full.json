@@ -1,0 +1,27 @@
+[
+    {
+        "file":  "pmgc_2025_gauntlet_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "8568125f93fa8de6a94bddce0aa36a8019a0a0072c67fee9df3654325ddbe37b"
+    },
+    {
+        "file":  "pmgc_2025_grand_finals_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "0863c2998fc5e2790b36560db3800e82d7e7429a64c0e2a56c9ad005742d239e"
+    },
+    {
+        "file":  "pmgc_2025_group_stage_group_green_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "25e74d41517f320941cce3e0653c6bb40ea9de5703d46a8dac116aceb0e43f87"
+    },
+    {
+        "file":  "pmgc_2025_group_stage_group_red_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "bca45107ef57b6f24b20543d4d6d6baefc43389409a448baf34d61ac97d15772"
+    },
+    {
+        "file":  "pmgc_2025_last_chance_teams_v1_full.json",
+        "rows":  16,
+        "sha256":  "1ccf70ac3f3ca1dbef388d250cd2d0470774e5f99903b0ca0846b234125977d3"
+    }
+]
